@@ -9,14 +9,15 @@ export default {
     const u = new URL(req.url);
     const m = u.pathname.match(/^\/feeds\/([a-z0-9-]+)\.xml$/);
     if (!m) return env.ASSETS.fetch(req);
-    let D;
+    // Newest copy wins: the one in the GitHub repository, or the one bundled with this deployment ("rev" in pins.json).
+    let R = null, B = null;
     try {
       const r = await fetch(SRC, { cf: { cacheTtl: 900, cacheEverything: true } });
-      if (!r.ok) throw new Error("source " + r.status);
-      D = await r.json();
-    } catch (e) {
-      D = await (await env.ASSETS.fetch(new URL("/data/pins.json", u))).json();
-    }
+      if (r.ok) R = await r.json();
+    } catch (e) {}
+    try { B = await (await env.ASSETS.fetch(new URL("/data/pins.json", u))).json(); } catch (e) {}
+    const D = R && B ? ((R.rev || 0) >= (B.rev || 0) ? R : B) : (R || B);
+    if (!D) return new Response("Feed source unavailable", { status: 503 });
     const b = D.boards.find(x => x.slug === m[1]);
     if (!b) return new Response("Not found", { status: 404 });
     const base = D.canonical || u.origin;
@@ -37,6 +38,6 @@ export default {
     const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>Honest Little Apps: ' + esc(b.board) +
       "</title><link>" + base + "/" + b.slug + "/</link><description>" + esc(b.desc) + "</description><language>en-us</language><lastBuildDate>" +
       new Date(today + "T09:00:00Z").toUTCString() + "</lastBuildDate>" + items.map(x => x[1]).join("") + "</channel></rss>\n";
-    return new Response(xml, { headers: { "content-type": "application/rss+xml; charset=utf-8", "cache-control": "public, max-age=900", "x-feed": "dynamic" } });
+    return new Response(xml, { headers: { "content-type": "application/rss+xml; charset=utf-8", "cache-control": "public, max-age=900", "x-feed": "dynamic", "x-rev": String(D.rev || 0) + (D === R ? "-repo" : "-bundled") } });
   },
 };

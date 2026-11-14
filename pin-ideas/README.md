@@ -9,7 +9,7 @@ Public home: https://honest-little-idea-lists.pages.dev (Cloudflare Pages projec
 - Ideas marked `"rss": false` were scheduled on Pinterest by CSV on 2026-11-14 and never appear in the feeds.
 
 ## Schedule a new Pin
-1. Add a row to the right board in `pins.json` with a unique `id`, the `app` id and a future `date` (YYYY-MM-DD).
+1. Add a row to the right board in `pins.json` and raise `rev` by one (the site uses whichever copy has the higher `rev`: this repository or the one bundled with the deployment) with a unique `id`, the `app` id and a future `date` (YYYY-MM-DD).
 2. Upload `img/<id>.jpg`.
 That is all: the feed picks the row up on its date. No build or deploy is needed for the Pin itself.
 
