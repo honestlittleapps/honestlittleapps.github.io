@@ -193,7 +193,8 @@
      "k": "Evening reset",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "thirty-minute-wind-down",
@@ -209,7 +210,8 @@
      "k": "Night routine",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "screen-free-before-bed",
@@ -231,7 +233,8 @@
      "k": "No-phone evening",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "bedroom-reset-checklist",
@@ -249,7 +252,8 @@
      "k": "Checklist",
      "app": 6796299594,
      "lay": "check",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "brain-dump-before-bed",
@@ -265,7 +269,8 @@
      "k": "Brain dump",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "sunday-night-reset",
@@ -283,7 +288,8 @@
      "k": "Sunday reset",
      "app": 6796299594,
      "lay": "check",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "after-work-shutdown",
@@ -298,7 +304,8 @@
      "k": "Shutdown ritual",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "sleep-sounds-to-try",
@@ -315,7 +322,8 @@
      "k": "Sleep sounds",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "bedtime-from-wake-time",
@@ -331,7 +339,8 @@
      "k": "Sleep schedule",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "bedtime-routine-chart",
@@ -348,7 +357,8 @@
      "k": "Routine chart",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     }
    ]
   },
@@ -388,7 +398,8 @@
      "k": "5 parts",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "new-years-eve-letter-prompts",
@@ -412,7 +423,8 @@
      "k": "December 31",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "letter-to-open-in-one-year",
@@ -432,7 +444,8 @@
      "k": "Time capsule",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "letter-for-a-hard-day",
@@ -449,7 +462,8 @@
      "k": "Open when you need it",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "birthday-letter-to-yourself",
@@ -469,7 +483,8 @@
      "k": "Every birthday",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "three-line-daily-letter",
@@ -484,7 +499,8 @@
      "k": "5 minutes a day",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "when-to-open-your-letter",
@@ -501,7 +517,8 @@
      "k": "Time capsule ideas",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "journal-prompts-dont-know-what-to-write",
@@ -523,7 +540,8 @@
      "k": "Blank page",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "end-of-year-reflection-questions",
@@ -543,7 +561,8 @@
      "k": "Year in review",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "gratitude-letter-prompts",
@@ -560,7 +579,8 @@
      "k": "Gratitude",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     }
    ]
   },
@@ -602,7 +622,8 @@
      "k": "Emergency binder",
      "app": 6792019825,
      "lay": "check",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "family-emergency-card",
@@ -620,7 +641,8 @@
      "k": "Wallet card",
      "app": 6792019825,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "family-meeting-places",
@@ -636,7 +658,8 @@
      "k": "Family plan",
      "app": 6792019825,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "72-hour-kit-checklist",
@@ -656,7 +679,8 @@
      "k": "Go bag",
      "app": 6792019825,
      "lay": "check",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "winter-car-emergency-kit",
@@ -676,7 +700,8 @@
      "k": "Winter driving",
      "app": 6792019825,
      "lay": "check",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "power-outage-first-10-minutes",
@@ -694,7 +719,8 @@
      "k": "Power outage",
      "app": 6792019825,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "emergency-plan-aging-parents",
@@ -714,7 +740,8 @@
      "k": "For older adults",
      "app": 6792019825,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "teach-kids-emergency-basics",
@@ -731,7 +758,8 @@
      "k": "For kids",
      "app": 6792019825,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "pet-emergency-checklist",
@@ -749,7 +777,8 @@
      "k": "Pets",
      "app": 6792019825,
      "lay": "check",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "home-fire-escape-plan",
@@ -766,7 +795,8 @@
      "k": "Fire safety",
      "app": 6792019825,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     }
    ]
   },
@@ -802,7 +832,8 @@
      "k": "Copy & paste",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "cancellation-policy-wording",
@@ -815,7 +846,8 @@
      "k": "Policy wording",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "appointment-reminder-text",
@@ -828,7 +860,8 @@
      "k": "Reminder",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "fully-booked-message",
@@ -841,7 +874,8 @@
      "k": "Fully booked",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "no-show-message",
@@ -854,7 +888,8 @@
      "k": "No-show",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "reschedule-reply",
@@ -867,7 +902,8 @@
      "k": "Reschedule",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "new-client-questions",
@@ -886,7 +922,8 @@
      "k": "New clients",
      "app": 6800187784,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "deposit-policy-wording",
@@ -899,7 +936,8 @@
      "k": "Deposits",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "late-client-policy",
@@ -912,7 +950,8 @@
      "k": "Running late",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "holiday-booking-message",
@@ -925,7 +964,8 @@
      "k": "Holiday season",
      "app": 6800187784,
      "lay": "script",
-     "x": ""
+     "x": "",
+     "rss": false
     }
    ]
   },
@@ -965,7 +1005,8 @@
      "k": "Science facts",
      "app": 6787641780,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "how-thunderstorms-form",
@@ -981,7 +1022,8 @@
      "k": "Weather science",
      "app": 6819697945,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "rule-of-72",
@@ -998,7 +1040,8 @@
      "k": "Money math",
      "app": 6787609925,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "make-24-number-puzzle",
@@ -1014,7 +1057,8 @@
      "k": "Number puzzle",
      "app": 6829238551,
      "lay": "list",
-     "x": "One answer: 3 × 7 + 5 − 2 = 24."
+     "x": "One answer: 3 × 7 + 5 − 2 = 24.",
+     "rss": false
     },
     {
      "id": "four-minute-focus-warm-up",
@@ -1030,7 +1074,8 @@
      "k": "Focus",
      "app": 6795713307,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "habit-stacking-formula",
@@ -1047,7 +1092,8 @@
      "k": "Habits",
      "app": 6823566932,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     }
    ]
   },
@@ -1086,7 +1132,8 @@
      "k": "2027 habit",
      "app": 6806471522,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "less-phone-2027",
@@ -1102,7 +1149,8 @@
      "k": "2027 habit",
      "app": 6795610975,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "read-bible-daily-2027",
@@ -1118,7 +1166,8 @@
      "k": "2027 habit",
      "app": 6794772046,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "understand-the-bible-2027",
@@ -1134,7 +1183,8 @@
      "k": "2027 habit",
      "app": 6820304462,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "subscription-audit-january",
@@ -1150,7 +1200,8 @@
      "k": "2027 money",
      "app": 6787559121,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "quit-vaping-plan-2027",
@@ -1167,7 +1218,8 @@
      "k": "2027 plan",
      "app": 6787461078,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "strength-habit-2027",
@@ -1184,7 +1236,8 @@
      "k": "2027 habit",
      "app": 6800233450,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "argue-better-2027",
@@ -1200,7 +1253,8 @@
      "k": "2027 for couples",
      "app": 6794421070,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "start-the-thing-2027",
@@ -1216,7 +1270,8 @@
      "k": "2027 habit",
      "app": 6794488304,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "sleep-schedule-2027",
@@ -1232,7 +1287,8 @@
      "k": "2027 habit",
      "app": 6796299594,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "letter-to-open-dec-31-2027",
@@ -1248,7 +1304,8 @@
      "k": "2027 tradition",
      "app": 6792827344,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "kids-daily-learning-2027",
@@ -1264,7 +1321,8 @@
      "k": "2027 for families",
      "app": 6788619891,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "screen-time-budget-2027",
@@ -1280,7 +1338,8 @@
      "k": "2027 habit",
      "app": 6792393696,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "parent-medications-2027",
@@ -1296,7 +1355,8 @@
      "k": "2027 for caregivers",
      "app": 6796910918,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     },
     {
      "id": "family-emergency-plan-2027",
@@ -1312,7 +1372,8 @@
      "k": "2027 for families",
      "app": 6792019825,
      "lay": "list",
-     "x": ""
+     "x": "",
+     "rss": false
     }
    ]
   }

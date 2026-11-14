@@ -5,8 +5,9 @@ Builds from pin-ideas/pins.json:
   /pin-ideas/feeds/<board>.xml    RSS feed holding only the ideas whose date has arrived
   /pin-ideas/index.html           list of guides
   /sitemap-pins.xml
-Pinterest reads each feed once a day and publishes any new item as a Pin, so adding a row to
-pins.json schedules a Pin. Safe to run locally: python3 pin-ideas/build.py"""
+Pinterest reads each connected feed once a day and publishes any new item as a Pin, so adding a row
+to pins.json (without "rss": false) schedules a Pin. Rows marked "rss": false were already scheduled
+on Pinterest through a CSV upload and only appear on the guide pages. Safe to run locally: python3 pin-ideas/build.py"""
 import json, os, html, datetime as dt, email.utils
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -102,7 +103,7 @@ def feed(b):
     out = []
     for i, p in enumerate(b["pins"]):
         d = pin_date(b, i)
-        if d > today:
+        if d > today or p.get("rss") is False:  # rss:false = already pinned another way
             continue
         a = APPS[str(p["app"])]
         link = f"{BASE}/pin-ideas/{b['slug']}/?pin={p['id']}#{p['id']}"
