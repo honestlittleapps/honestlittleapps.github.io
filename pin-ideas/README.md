@@ -18,8 +18,14 @@ That is all: the feed picks the row up on its date. No build or deploy is needed
 RAW=https://raw.githubusercontent.com/honestlittleapps/honestlittleapps.github.io/main
 PIN_OUT=site PIN_PREFIX="" PIN_IMG=$RAW/pin-ideas/img PIN_ICON=$RAW/icons PIN_HOME=https://honestlittleapps.github.io \
 PIN_HEAD='<meta name="p:domain_verify" content="491c35f79987dd25c63547081359b023"/>' python3 pin-ideas/build.py
-cp pin-ideas/pins.json site/data/pins.json; cp pin-ideas/cloudflare-worker.js site/_worker.js
+cp pin-ideas/pins.json site/data/pins.json; cp pin-ideas/cloudflare-worker.js site/_worker.js; cp pin-ideas/printables/*.pdf site/printables/
 ```
 Keep the Google and IndexNow verification files from the live site in `site/`, zip it and upload it as a new deployment of the Pages project.
 
 Rules: one app per idea, facts only, no health or outcome promises, developer named in every description.
+
+## Printable PDFs
+Every idea has a one-page Letter-size PDF at `/printables/<id>.pdf` on the Cloudflare site, with a QR code to the app's App Store page
+(campaign token `printable-<board>`). The 102 current PDFs are in `printables.zip`; unzip it to `pin-ideas/printables/` before running the
+build so the guide pages get their "Free printable (PDF)" buttons, then copy the PDFs to `site/printables/`.
+`make_printables.py` is the generator (headless Chrome via Playwright plus the `qrcode` package; adjust its font and icon paths).

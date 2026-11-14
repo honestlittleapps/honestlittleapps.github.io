@@ -24,6 +24,7 @@ HOME = E("PIN_HOME", "")                  # main site, for links back
 HEAD = E("PIN_HEAD", "")                  # extra tags for the index page head
 CANON = D.get("canonical") or (BASE + PREFIX)   # public home of the guides (used for canonical URLs and feed links)
 IMGABS = IMG if IMG.startswith("http") else BASE + IMG
+PDF = E("PIN_PDF", PREFIX + "/printables") if os.path.isdir(os.path.join(HERE, "printables")) else ""   # printable PDFs, if present
 today = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).date()
 h = lambda s: html.escape(str(s), quote=True)
 
@@ -48,6 +49,7 @@ section.idea{background:#fff;border-radius:22px;padding:24px;margin:0 0 22px;box
 .idea ol,.idea ul{margin:0 0 14px;padding-left:24px}.idea li{margin:6px 0}.idea ul.check{list-style:none;padding-left:0}.idea ul.check li{padding-left:34px;position:relative}
 .idea ul.check li:before{content:"";position:absolute;left:0;top:5px;width:20px;height:20px;border:2px solid var(--a);border-radius:6px}
 blockquote{margin:0 0 14px;padding:16px 18px;background:#f3f6f5;border-left:4px solid var(--a);border-radius:12px;font-size:18px}
+.pdfbtn{display:inline-block;margin:0 0 14px;padding:9px 13px;border:1.5px solid var(--a);color:var(--a);border-radius:11px;text-decoration:none;font-weight:700;font-size:15px}
 .copy{font:inherit;font-size:15px;font-weight:650;border:1px solid #d5d5d5;background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer;margin:0 0 14px}
 .pinimg{display:block;width:100%;max-width:330px;height:auto;border-radius:16px;margin:4px 0 16px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .app{display:flex;gap:14px;align-items:center;border-top:1px solid #eee;padding-top:16px;margin-top:6px}.app img{width:60px;height:60px;border-radius:14px;flex:none}
@@ -72,6 +74,8 @@ def idea_html(b, p):
         body = "<ol>" + "".join(f"<li>{h(x)}</li>" for x in p["li"]) + "</ol>"
     if p.get("x"):
         body += f"<details><summary>Show the answer</summary><p>{h(p['x'])}</p></details>"
+    if PDF:
+        body += f"<p><a class='pdfbtn' href='{PDF}/{h(p['id'])}.pdf'>Free printable (PDF)</a></p>"
     st = store(p["app"], b["ct"])
     return (f"<section class='idea' id='{h(p['id'])}' style='--a:{a['color']}'><div class='txt'><div class='kick'>{h(p['k'])}</div><h2>{h(p['h'])}</h2>"
             f"<p>{h(p['d'])}</p>{body}</div>"
@@ -154,8 +158,24 @@ def main():
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
         f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{h(t)} | Honest Little Apps</title>"
         f"<meta name='description' content='{h(dsc)}'><link rel='canonical' href='{CANON}/'>{HEAD}<link rel='icon' href='{HOME}/favicon.png'><style>{CSS}</style></head>"
-        f"<body><div class='w'><header class='top'><a href='{HOME}/'>Honest Little Apps</a></header><h1>{h(t)}</h1><p class='lead'>{h(dsc)}</p><div class='grid'>{cards}</div>"
+        f"<body><div class='w'><header class='top'><a href='{HOME}/'>Honest Little Apps</a></header><h1>{h(t)}</h1><p class='lead'>{h(dsc)}</p><div class='grid'>{cards}</div>{('<p style=\'margin-top:22px\'><a class=\'pdfbtn\' style=\'--a:#2b2b2e\' href=\'' + PDF + '/\'>All free printables (PDF)</a></p>') if PDF and E('PIN_OUT') else ''}"
         f"<footer><p>Made by <a href='{HOME}/'>Honest Little Apps</a>, a small iPhone app studio.</p></footer></div></body></html>")
+    if E("PIN_OUT") and PDF:   # printable index + plain-text summary for AI assistants
+        os.makedirs(os.path.join(OUT, "printables"), exist_ok=True)
+        pt_, pd_ = "Free Printable Checklists, Prompts and Templates (PDF)", "Free one-page printables from Honest Little Apps: bedtime routine charts, journal and letter prompts, family emergency checklists, client message templates, brain breaks and New Year habit sheets. Letter size, no sign-up."
+        secs = "".join(f"<h2>{h(b['board'])}</h2><ul>" + "".join(f"<li><a href='{PDF}/{h(p['id'])}.pdf'>{h(p['t'])}</a> (PDF)</li>" for p in b["pins"]) + "</ul>" for b in D["boards"])
+        open(os.path.join(OUT, "printables", "index.html"), "w", encoding="utf-8").write(
+            f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{h(pt_)} | Honest Little Apps</title>"
+            f"<meta name='description' content='{h(pd_)}'><link rel='canonical' href='{CANON}/printables/'><link rel='icon' href='{HOME}/favicon.png'><style>{CSS}h2{{margin-top:28px}}li{{margin:6px 0}}</style></head>"
+            f"<body><div class='w'><header class='top'><a href='{HOME}/'>Honest Little Apps</a> › <a href='{PREFIX}/'>Ideas</a></header><h1>{h(pt_)}</h1><p class='lead'>{h(pd_)}</p>{secs}"
+            f"<footer><p>Made by <a href='{HOME}/'>Honest Little Apps</a>, a small iPhone app studio. Each sheet names the app it comes from.</p></footer></div></body></html>")
+        urls.append(f"{CANON}/printables/")
+        urls += [f"{CANON}/printables/{p['id']}.pdf" for b in D["boards"] for p in b["pins"]]
+        llm = ["# Honest Little Apps: idea lists and free printables", "", "> Short idea lists, checklists and message templates, each paired with one free iPhone app from Honest Little Apps, a small independent app studio. Every idea also has a one-page printable PDF.", "", "## Guides", ""]
+        llm += [f"- [{b['title']}]({CANON}/{b['slug']}/): {b['desc']}" for b in D["boards"]]
+        llm += ["", "## Apps mentioned", ""] + [f"- [{a['name']}](https://apps.apple.com/app/id{k}): {a['line'][0].upper() + a['line'][1:]}. Free on the App Store for iPhone." for k, a in APPS.items()]
+        llm += ["", "## Printables", "", f"- [All free printable PDFs]({CANON}/printables/)"]
+        open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(llm) + "\n")
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls)
     smx = f"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">{sm}</urlset>\n"
     if E("PIN_OUT"):   # standalone copy of the guides (their public home)
