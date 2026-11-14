@@ -1,0 +1,1320 @@
+{
+ "pt": "129123876",
+ "base": "https://honestlittleapps.github.io",
+ "apps": {
+  "6796299594": {
+   "name": "Sleepward: Bedtime Routine",
+   "short": "Sleepward",
+   "color": "#2d327a",
+   "theme": "sleep",
+   "line": "a four-minute evening reset and wind-down routine with sleep sounds"
+  },
+  "6792827344": {
+   "name": "Dear You: Daily Letters",
+   "short": "Dear You",
+   "color": "#8f2a1f",
+   "theme": "letter",
+   "line": "a private journal of daily letters and sealed letters to your future self"
+  },
+  "6792019825": {
+   "name": "Family Ready: Emergency Plan",
+   "short": "Family Ready",
+   "color": "#c0620e",
+   "theme": "ready",
+   "line": "a free offline emergency card and family emergency plan"
+  },
+  "6800187784": {
+   "name": "BookingSolved: Client Booking",
+   "short": "BookingSolved",
+   "color": "#12806a",
+   "theme": "booking",
+   "line": "turns client appointment requests into Apple Calendar bookings and ready-to-send replies"
+  },
+  "6787641780": {
+   "name": "Fluxo: Gravity Runner",
+   "short": "Fluxo",
+   "color": "#6a1fbf",
+   "theme": "dark",
+   "line": "a one-tap gravity-flip arcade runner that plays offline"
+  },
+  "6819697945": {
+   "name": "RushOrb: Storm Atlas",
+   "short": "RushOrb",
+   "color": "#2f6fa6",
+   "theme": "dark",
+   "line": "a one-thumb 3D adventure where you switch the weather to clear the path"
+  },
+  "6787609925": {
+   "name": "Cash Empire Clicker",
+   "short": "Cash Empire",
+   "color": "#1f7a3a",
+   "theme": "dark",
+   "line": "an idle tycoon money clicker game"
+  },
+  "6829238551": {
+   "name": "Number Puzzles: Sumbriska",
+   "short": "Sumbriska",
+   "color": "#23406e",
+   "theme": "light",
+   "line": "a calm number puzzle where flipping bridges brings each island to its target sum"
+  },
+  "6795713307": {
+   "name": "SkillArena: Focus Training",
+   "short": "SkillArena",
+   "color": "#1d5fbf",
+   "theme": "dark",
+   "line": "four minutes of daily focus, memory and reaction challenges with personal bests"
+  },
+  "6823566932": {
+   "name": "Puffgrove: Grove Creatures",
+   "short": "Puffgrove",
+   "color": "#3f7a2a",
+   "theme": "light",
+   "line": "a virtual pet game where your creature's habits grow from what you place in its grove"
+  },
+  "6806471522": {
+   "name": "Dropkin: Water Reminder",
+   "short": "Dropkin",
+   "color": "#2b7fae",
+   "theme": "light",
+   "line": "a one-tap water tracker and reminder built around the bottle you carry"
+  },
+  "6795610975": {
+   "name": "FocusPass: App Blocker",
+   "short": "FocusPass",
+   "color": "#0d7a4f",
+   "theme": "focuspass",
+   "line": "blocks chosen apps using Apple's Screen Time system and grants short timed Passes when you need access"
+  },
+  "6794772046": {
+   "name": "FORGED: Daily Bible for Men",
+   "short": "FORGED",
+   "color": "#8a2c0c",
+   "theme": "forged",
+   "line": "a 90-day Bible plan and Christian devotional for men, about ten minutes a day"
+  },
+  "6820304462": {
+   "name": "Wayfold: Understand the Bible",
+   "short": "Wayfold",
+   "color": "#8a6a2e",
+   "theme": "light",
+   "line": "chapter-by-chapter Bible study with questions and the verse behind each answer"
+  },
+  "6787559121": {
+   "name": "MoneyShield: Sub Tracker",
+   "short": "MoneyShield",
+   "color": "#1f6b4a",
+   "theme": "light",
+   "line": "a subscription and free-trial tracker with cancel-by reminders and no bank connection"
+  },
+  "6787461078": {
+   "name": "CraveBreaker: Quit Vaping",
+   "short": "CraveBreaker",
+   "color": "#127a6a",
+   "theme": "light",
+   "line": "a plan for vaping cravings, trigger tracking and a private quit journey that works offline"
+  },
+  "6800233450": {
+   "name": "Sturdy: Strength on GLP-1",
+   "short": "Sturdy",
+   "color": "#4a4a48",
+   "theme": "light",
+   "line": "a strength training planner and protein log for adults using GLP-1 or other prescribed weight-management medication"
+  },
+  "6794421070": {
+   "name": "UnFight: Couples & Marriage",
+   "short": "UnFight",
+   "color": "#6b2a5e",
+   "theme": "light",
+   "line": "a private place to pause during an argument, find clearer words and decide what to do next"
+  },
+  "6794488304": {
+   "name": "Now: ADHD Task Starter",
+   "short": "Now",
+   "color": "#c2454a",
+   "theme": "light",
+   "line": "pick one task and start with a short visible timer; built for people who find starting hard, including many with ADHD"
+  },
+  "6788619891": {
+   "name": "Brainy Bucks: Math & Reading",
+   "short": "Brainy Bucks",
+   "color": "#5b2a9e",
+   "theme": "light",
+   "line": "short daily math, reading and phonics quests for kids, with parent progress notes"
+  },
+  "6792393696": {
+   "name": "Time Debt: Screen Time",
+   "short": "Time Debt",
+   "color": "#5a3fc0",
+   "theme": "dark",
+   "line": "an app blocker where extra minutes today are borrowed from tomorrow's allowance"
+  },
+  "6796910918": {
+   "name": "DoseBeacon: Pill Reminder",
+   "short": "DoseBeacon",
+   "color": "#b5560c",
+   "theme": "light",
+   "line": "large-text pill reminders for older adults, with a shared dose record for approved family caregivers"
+  }
+ },
+ "boards": [
+  {
+   "slug": "bedtime-routine-ideas",
+   "board": "Bedtime Routine Ideas for Adults",
+   "app": 6796299594,
+   "start": "2026-11-14",
+   "every": 3,
+   "ct": "pin-bedtime-routine",
+   "title": "Bedtime Routine Ideas for Adults: 10 Simple Wind-Down Routines",
+   "desc": "Ten short bedtime routine ideas for adults: a 4-minute evening reset, a 30-minute wind-down, screen-free things to do before bed, a bedroom checklist and a Sunday night reset.",
+   "intro": "A bedtime routine does not need an hour, a bath or a new lamp. It needs a few small steps you repeat in the same order. Here are ten routines you can copy tonight, from four minutes to half an hour.",
+   "faq": [
+    [
+     "What is a good bedtime routine for adults?",
+     "A good routine is short and repeatable: put screens down, dim the lights, get tomorrow's first task out of your head and onto paper, wash up, then read or stretch until lights out. Doing the same steps in the same order matters more than how long it takes."
+    ],
+    [
+     "How long should a wind-down routine be?",
+     "Anything from four to thirty minutes works. Start with a routine short enough that you will do it on a bad day, then add steps once it sticks."
+    ]
+   ],
+   "pins": [
+    {
+     "id": "four-minute-evening-reset",
+     "h": "The 4-minute evening reset",
+     "li": [
+      "Write tomorrow's first task on paper",
+      "Set out one thing for the morning",
+      "Dim the lights in the room you're in",
+      "Put your phone on the charger, out of reach"
+     ],
+     "t": "The 4-Minute Evening Reset: A Simple Bedtime Routine for Adults",
+     "d": "Four small steps to close the day and make tomorrow easier to start. A short evening routine for adults who want a calmer night.",
+     "k": "Evening reset",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "thirty-minute-wind-down",
+     "h": "A 30-minute wind-down, minute by minute",
+     "li": [
+      "30 min: screens down, lights lower",
+      "25 min: warm shower or wash your face",
+      "15 min: stretch gently or read paper pages",
+      "5 min: bed, slow breathing, lights out"
+     ],
+     "t": "30-Minute Wind-Down Routine Before Bed (Minute by Minute)",
+     "d": "A simple night routine you can follow by the clock: screens down, wash up, stretch or read, lights out.",
+     "k": "Night routine",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "screen-free-before-bed",
+     "h": "10 screen-free things to do before bed",
+     "li": [
+      "Read a paper book",
+      "Stretch for five minutes",
+      "Lay out tomorrow's clothes",
+      "Write three lines in a journal",
+      "Take a warm shower",
+      "Tidy one small surface",
+      "Make a cup of herbal tea",
+      "Listen to rain or brown noise",
+      "Do a slow crossword",
+      "Plan tomorrow's first task"
+     ],
+     "t": "10 Screen-Free Things to Do Before Bed Instead of Scrolling",
+     "d": "Ten easy things to do before bed that don't involve a screen. Pick two and repeat them every night.",
+     "k": "No-phone evening",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "bedroom-reset-checklist",
+     "h": "Bedroom reset checklist",
+     "li": [
+      "Room cool, dark and quiet",
+      "Nightstand cleared",
+      "Charger moved across the room",
+      "Tomorrow's clothes out",
+      "Glass of water by the bed",
+      "Alarm set, phone face down"
+     ],
+     "t": "Bedroom Reset Checklist: 6 Things to Do Before You Get Into Bed",
+     "d": "A six-step bedroom checklist for a calmer night: cool, dark, tidy and phone out of reach.",
+     "k": "Checklist",
+     "app": 6796299594,
+     "lay": "check",
+     "x": ""
+    },
+    {
+     "id": "brain-dump-before-bed",
+     "h": "What to write down before bed",
+     "li": [
+      "Tomorrow's top three",
+      "One worry, and its next small step",
+      "One good thing from today",
+      "What can wait until later"
+     ],
+     "t": "Brain Dump Before Bed: 4 Things to Write Down Tonight",
+     "d": "A four-line brain dump template for the end of the day, so tomorrow's list stops running in your head.",
+     "k": "Brain dump",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "sunday-night-reset",
+     "h": "Sunday night reset for a calmer week",
+     "li": [
+      "Look over the week's calendar",
+      "Pick Monday's first task",
+      "Set out clothes and bag",
+      "Fill the water bottle",
+      "Charge everything",
+      "Lights low an hour before bed"
+     ],
+     "t": "Sunday Night Reset Routine: 6 Steps for a Calmer Week",
+     "d": "A Sunday reset checklist that takes about fifteen minutes and makes Monday morning easier.",
+     "k": "Sunday reset",
+     "app": 6796299594,
+     "lay": "check",
+     "x": ""
+    },
+    {
+     "id": "after-work-shutdown",
+     "h": "Can't switch off after work? Try a 3-step shutdown",
+     "li": [
+      "Write down what's unfinished",
+      "Write the first step for tomorrow",
+      "Say “done for today” and change the lighting"
+     ],
+     "t": "After-Work Shutdown Routine: 3 Steps to Switch Off in the Evening",
+     "d": "A three-step shutdown ritual for the end of the workday, so work stays at work and the evening starts.",
+     "k": "Shutdown ritual",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "sleep-sounds-to-try",
+     "h": "Sleep sounds: which one to try first",
+     "li": [
+      "Rain: steady and soft",
+      "Brown noise: a deep, low rumble",
+      "Fan: familiar and even",
+      "Ocean waves: a slow rhythm",
+      "Night forest: quiet and spacious"
+     ],
+     "t": "Sleep Sounds to Try Tonight: Rain, Brown Noise, Fan, Ocean or Forest",
+     "d": "Five kinds of sleep sounds and what each one is like, so you can pick one to try first.",
+     "k": "Sleep sounds",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "bedtime-from-wake-time",
+     "h": "Pick your bedtime by starting with your wake-up time",
+     "li": [
+      "Choose the time you have to wake up",
+      "Count back the hours of sleep you need (most adults are advised seven or more)",
+      "Add 30 minutes to wind down",
+      "That is when your routine starts"
+     ],
+     "t": "How to Pick a Bedtime: Start With Your Wake-Up Time",
+     "d": "A four-step way to work out your bedtime by counting back from the time you need to wake up.",
+     "k": "Sleep schedule",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "bedtime-routine-chart",
+     "h": "A bedtime routine chart for adults",
+     "li": [
+      "9:30  Screens down",
+      "9:35  Evening reset: plan, tidy, dim",
+      "9:45  Wash up",
+      "10:00  Read or stretch",
+      "10:25  Sleep sounds on, lights out"
+     ],
+     "t": "Bedtime Routine Chart for Adults: An Example Evening Schedule",
+     "d": "An example evening schedule for adults from 9:30 to lights out. Shift the times to match your own wake-up time.",
+     "k": "Routine chart",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "slug": "letters-to-your-future-self",
+   "board": "Journal Prompts & Letters to Your Future Self",
+   "app": 6792827344,
+   "start": "2026-11-14",
+   "every": 3,
+   "ct": "pin-future-self-letters",
+   "title": "Letter to Your Future Self: Prompts, Questions and Ideas",
+   "desc": "How to write a letter to your future self, with prompts for New Year's Eve, birthdays and hard days, a 3-line daily letter, and end-of-year reflection questions.",
+   "intro": "A letter to your future self is the simplest time capsule there is. Write down an ordinary day, what you hope for and what you're afraid of, then seal it. These prompts give you somewhere to start.",
+   "faq": [
+    [
+     "How do you start a letter to your future self?",
+     "Start with today: where you are, who you spend time with and what a normal day looks like. Then add what you're proud of, what worries you and what you hope is true when you open it."
+    ],
+    [
+     "When should you open a letter to your future self?",
+     "One year is the classic choice. Birthdays, New Year's Eve and the end of a school or work year also make natural opening dates."
+    ]
+   ],
+   "pins": [
+    {
+     "id": "how-to-write-future-self-letter",
+     "h": "How to write a letter to your future self",
+     "li": [
+      "Where you are today",
+      "What you're proud of",
+      "What worries you right now",
+      "What you hope is true when you open it",
+      "One promise to yourself"
+     ],
+     "t": "How to Write a Letter to Your Future Self (5 Parts)",
+     "d": "A five-part outline for writing a letter to your future self, from where you are today to one promise you want to keep.",
+     "k": "5 parts",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "new-years-eve-letter-prompts",
+     "h": "12 prompts for a New Year's Eve letter to yourself",
+     "li": [
+      "The best day of this year was…",
+      "The hardest thing I got through…",
+      "Someone I'm grateful for…",
+      "A habit I want to keep…",
+      "Something I'm ready to drop…",
+      "What surprised me…",
+      "What I learned about myself…",
+      "A place I want to go…",
+      "Who I want to see more…",
+      "One thing I'll try…",
+      "What I hope feels different…",
+      "Dear me, please remember…"
+     ],
+     "t": "12 New Year's Eve Letter to Yourself Prompts",
+     "d": "Twelve sentence starters for a New Year's Eve letter to yourself. Write it on December 31 and open it a year later.",
+     "k": "December 31",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "letter-to-open-in-one-year",
+     "h": "A letter to open in one year: 8 questions",
+     "li": [
+      "Where do you live, and with whom?",
+      "What does a normal Tuesday look like?",
+      "What are you saving for?",
+      "What are you afraid of?",
+      "Who do you talk to most?",
+      "What are you reading or watching?",
+      "What do you want more of?",
+      "What should next-year you know?"
+     ],
+     "t": "Letter to Open in One Year: 8 Questions to Answer",
+     "d": "Eight questions to answer in a letter you'll open one year from now. The ordinary details are the ones you'll be glad you kept.",
+     "k": "Time capsule",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "letter-for-a-hard-day",
+     "h": "A letter for a hard day",
+     "li": [
+      "Remind yourself what you've already come through",
+      "Name three people you can call",
+      "List what helps: a walk, a shower, sleep, food",
+      "Say what you'd tell a friend in your place",
+      "End with: this will pass, too"
+     ],
+     "t": "Write a Letter to Yourself for a Hard Day (Open When You Need It)",
+     "d": "Write this one on a good day and keep it for a bad one: five things to tell yourself when you need them.",
+     "k": "Open when you need it",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "birthday-letter-to-yourself",
+     "h": "Birthday letter to yourself: 8 prompts",
+     "li": [
+      "This year I became…",
+      "I'm proudest of…",
+      "I was wrong about…",
+      "I laughed hardest when…",
+      "I want to remember…",
+      "I forgive myself for…",
+      "Next year I want to feel…",
+      "A wish for the year ahead…"
+     ],
+     "t": "Birthday Letter to Yourself: 8 Journal Prompts",
+     "d": "Eight prompts for a yearly birthday letter to yourself. Keep them together and reread the stack every year.",
+     "k": "Every birthday",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "three-line-daily-letter",
+     "h": "The 3-line daily letter",
+     "li": [
+      "Line 1: one thing I noticed today",
+      "Line 2: one thing I'm letting go",
+      "Line 3: one thing for tomorrow"
+     ],
+     "t": "The 3-Line Daily Letter: A 5-Minute Journaling Habit",
+     "d": "A daily journaling habit that takes five minutes: three lines, written as a short letter to yourself.",
+     "k": "5 minutes a day",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "when-to-open-your-letter",
+     "h": "When should you open a letter to yourself?",
+     "li": [
+      "In one month: after a new start",
+      "In six months: to check on a goal",
+      "On your next birthday",
+      "On New Year's Eve",
+      "In five years: the long view"
+     ],
+     "t": "When to Open a Letter to Your Future Self: 5 Ideas",
+     "d": "Five opening dates for a letter to your future self, from one month to five years.",
+     "k": "Time capsule ideas",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "journal-prompts-dont-know-what-to-write",
+     "h": "10 journal prompts for when you don't know what to write",
+     "li": [
+      "Right now I feel…",
+      "Today I noticed…",
+      "Something small that went well…",
+      "What I'm avoiding…",
+      "A question I can't answer yet…",
+      "What I need more of…",
+      "What I need less of…",
+      "Someone I'm thinking about…",
+      "If I had a free day…",
+      "One thing I want to remember…"
+     ],
+     "t": "10 Journal Prompts for When You Don't Know What to Write",
+     "d": "Ten simple journal prompts for blank-page days. Pick one and write for five minutes.",
+     "k": "Blank page",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "end-of-year-reflection-questions",
+     "h": "End-of-year reflection: 8 questions for 2026",
+     "li": [
+      "What am I glad I did?",
+      "What do I wish I'd done sooner?",
+      "What drained me?",
+      "What gave me energy?",
+      "Who showed up for me?",
+      "What did I learn the hard way?",
+      "What am I carrying into 2027?",
+      "What am I leaving behind?"
+     ],
+     "t": "End-of-Year Reflection Questions: 8 Journal Prompts for 2026",
+     "d": "Eight end-of-year reflection questions to answer before 2027 starts.",
+     "k": "Year in review",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "gratitude-letter-prompts",
+     "h": "A gratitude letter you never have to send",
+     "li": [
+      "Pick one person",
+      "Name the exact moment they helped",
+      "Say what it changed for you",
+      "Tell them what you'd like them to know",
+      "Keep it, or read it to them"
+     ],
+     "t": "How to Write a Gratitude Letter (5 Steps)",
+     "d": "A five-step outline for a gratitude letter to someone who helped you, whether or not you send it.",
+     "k": "Gratitude",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "slug": "family-emergency-binder",
+   "board": "Emergency Binder & Family Emergency Plan",
+   "app": 6792019825,
+   "start": "2026-11-14",
+   "every": 3,
+   "ct": "pin-emergency-binder",
+   "title": "Family Emergency Binder and Plan: 10 Checklists",
+   "desc": "Ten family emergency checklists: what goes in an emergency binder, a family emergency card, meeting places, a 72-hour kit, a winter car kit, a power outage plan and a home fire escape plan.",
+   "intro": "An emergency plan is mostly a few things written down before you need them: phone numbers, meeting places, medications and where the documents are. These ten checklists cover the ones families ask about most.",
+   "faq": [
+    [
+     "What should be in a family emergency binder?",
+     "Copies of IDs and birth certificates, insurance policies, medication and allergy lists, emergency contacts including one out of town, pet records, photos of each room for a home inventory, and notes on where to shut off water, gas and power."
+    ],
+    [
+     "How much water should a 72-hour kit have?",
+     "The usual guidance is one gallon of water per person per day, so three gallons per person for 72 hours, plus extra for pets."
+    ]
+   ],
+   "pins": [
+    {
+     "id": "emergency-binder-checklist",
+     "h": "What goes in a family emergency binder",
+     "li": [
+      "Copies of IDs and birth certificates",
+      "Insurance policies and agent contacts",
+      "Medication and allergy lists",
+      "Emergency contacts, including one out of town",
+      "Pet records and vet contact",
+      "Photos of each room for a home inventory",
+      "Where to shut off water, gas and power"
+     ],
+     "t": "Family Emergency Binder Checklist: What to Put Inside",
+     "d": "A seven-item checklist for a family emergency binder, from document copies to where the shut-offs are.",
+     "k": "Emergency binder",
+     "app": 6792019825,
+     "lay": "check",
+     "x": ""
+    },
+    {
+     "id": "family-emergency-card",
+     "h": "What to write on a family emergency card",
+     "li": [
+      "Each person's name and phone number",
+      "One out-of-town contact",
+      "Two meeting places",
+      "Allergies and medications",
+      "Doctor and pharmacy numbers",
+      "Who may pick up the kids"
+     ],
+     "t": "Family Emergency Contact Card: 6 Things to Write on It",
+     "d": "Six things to write on a family emergency card that fits in a wallet or backpack.",
+     "k": "Wallet card",
+     "app": 6792019825,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "family-meeting-places",
+     "h": "Pick two family meeting places",
+     "li": [
+      "One right outside your home, for a fire",
+      "One outside your neighbourhood, if you can't get home",
+      "One out-of-town contact everyone can call",
+      "Write all three on a card in every bag"
+     ],
+     "t": "Family Emergency Plan: Pick Two Meeting Places",
+     "d": "Every family emergency plan needs two meeting places and one out-of-town contact. Here is how to choose them.",
+     "k": "Family plan",
+     "app": 6792019825,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "72-hour-kit-checklist",
+     "h": "72-hour kit checklist",
+     "li": [
+      "Water: one gallon per person per day",
+      "Food that needs no cooking",
+      "Flashlight and spare batteries",
+      "First aid kit and medications",
+      "Phone charger or power bank",
+      "Battery or hand-crank radio",
+      "Copies of key documents",
+      "Some cash in small bills"
+     ],
+     "t": "72-Hour Emergency Kit Checklist for Families",
+     "d": "An eight-item 72-hour kit checklist: water, food, light, first aid, power, radio, documents and cash.",
+     "k": "Go bag",
+     "app": 6792019825,
+     "lay": "check",
+     "x": ""
+    },
+    {
+     "id": "winter-car-emergency-kit",
+     "h": "Winter car emergency kit",
+     "li": [
+      "Blanket and warm layers",
+      "Ice scraper and small shovel",
+      "Jumper cables",
+      "Flashlight",
+      "Water and snacks",
+      "Phone charger",
+      "Sand or cat litter for traction",
+      "First aid kit"
+     ],
+     "t": "Winter Car Emergency Kit Checklist: 8 Things to Keep in the Trunk",
+     "d": "Eight things to keep in the car all winter in case you get stuck.",
+     "k": "Winter driving",
+     "app": 6792019825,
+     "lay": "check",
+     "x": ""
+    },
+    {
+     "id": "power-outage-first-10-minutes",
+     "h": "Power out? The first 10 minutes",
+     "li": [
+      "Check whether neighbours are out too",
+      "Report it to your utility",
+      "Use flashlights, not candles",
+      "Keep fridge and freezer doors shut",
+      "Unplug sensitive electronics",
+      "Check on anyone who relies on powered medical devices"
+     ],
+     "t": "Power Outage Checklist: What to Do in the First 10 Minutes",
+     "d": "Six things to do in the first ten minutes of a power outage.",
+     "k": "Power outage",
+     "app": 6792019825,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "emergency-plan-aging-parents",
+     "h": "Emergency plan for aging parents: 8 things to write down",
+     "li": [
+      "Medications and doses",
+      "Doctors and pharmacy",
+      "Mobility or hearing needs",
+      "Medical devices that need power",
+      "A neighbour who has a key",
+      "Where the documents are kept",
+      "Preferred hospital",
+      "Who calls whom"
+     ],
+     "t": "Emergency Plan for Aging Parents: 8 Things to Write Down",
+     "d": "Eight details to write down for an older parent's emergency plan, so everyone in the family has them.",
+     "k": "For older adults",
+     "app": 6792019825,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "teach-kids-emergency-basics",
+     "h": "Teach kids these 5 things for emergencies",
+     "li": [
+      "Their full name and a parent's full name",
+      "One phone number by heart",
+      "Their home address",
+      "How to call 911 and what to say",
+      "The family meeting place"
+     ],
+     "t": "5 Things to Teach Kids for Emergencies",
+     "d": "Five things every child should know before an emergency: names, a phone number, the address, how to call 911 and where to meet.",
+     "k": "For kids",
+     "app": 6792019825,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "pet-emergency-checklist",
+     "h": "Pet emergency checklist",
+     "li": [
+      "Food and water for several days",
+      "Leash, carrier and a spare collar with ID",
+      "Medications and vet records",
+      "A recent photo of you with your pet",
+      "Litter or waste bags",
+      "A familiar blanket or toy"
+     ],
+     "t": "Pet Emergency Kit Checklist: 6 Things to Pack",
+     "d": "A six-item emergency kit checklist for dogs and cats.",
+     "k": "Pets",
+     "app": 6792019825,
+     "lay": "check",
+     "x": ""
+    },
+    {
+     "id": "home-fire-escape-plan",
+     "h": "Draw a home fire escape plan in 10 minutes",
+     "li": [
+      "Sketch each floor of your home",
+      "Mark two ways out of every room",
+      "Choose one meeting spot outside",
+      "Check that the smoke alarms work",
+      "Practise the drill twice a year"
+     ],
+     "t": "Home Fire Escape Plan: How to Draw One in 10 Minutes",
+     "d": "Five steps to a home fire escape plan the whole family can follow.",
+     "k": "Fire safety",
+     "app": 6792019825,
+     "lay": "list",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "slug": "client-booking-message-templates",
+   "board": "Client Booking Message Templates",
+   "app": 6800187784,
+   "start": "2026-11-14",
+   "every": 3,
+   "ct": "pin-booking-templates",
+   "title": "Client Booking Message Templates: Confirmations, Reminders and Policies",
+   "desc": "Copy-and-paste client message templates for appointment businesses: booking confirmation, 24-hour reminder, cancellation policy, no-show message, deposit policy, late policy and holiday booking.",
+   "intro": "If you take appointments, you send the same ten messages every week. Here they are, written to be friendly and clear. Copy one, swap in your own details and save it as a text shortcut.",
+   "faq": [
+    [
+     "What should a booking confirmation message say?",
+     "The service, the day and date, the time, the address and how to change the appointment. Keep it to three or four short sentences."
+    ],
+    [
+     "How do you word a cancellation policy politely?",
+     "Lead with understanding, state the notice period you need, then say plainly what a late cancellation or no-show costs. A warm tone and a firm number can sit in the same message."
+    ]
+   ],
+   "pins": [
+    {
+     "id": "booking-confirmation-message",
+     "h": "Booking confirmation message",
+     "li": [
+      "Hi [Name]! You're booked for [service] on [day, date] at [time]. The address is [address]. If anything changes, reply here at least 24 hours ahead. See you then!"
+     ],
+     "t": "Booking Confirmation Message Template for Clients (Copy and Paste)",
+     "d": "A booking confirmation text you can copy, paste and reuse for every client appointment.",
+     "k": "Copy & paste",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "cancellation-policy-wording",
+     "h": "A friendly cancellation policy",
+     "li": [
+      "Life happens! Please give at least 24 hours' notice to cancel or move your appointment. Late cancellations and no-shows are charged [amount] of the service. Thank you for respecting my time."
+     ],
+     "t": "Cancellation Policy Wording for Salons, Lash and Nail Techs",
+     "d": "Friendly but clear cancellation policy wording for small appointment businesses.",
+     "k": "Policy wording",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "appointment-reminder-text",
+     "h": "24-hour appointment reminder text",
+     "li": [
+      "Hi [Name], a quick reminder of your [service] tomorrow at [time]. Reply C to confirm or R to reschedule. See you soon!"
+     ],
+     "t": "Appointment Reminder Text Template (24 Hours Before)",
+     "d": "A short appointment reminder text to send clients the day before.",
+     "k": "Reminder",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "fully-booked-message",
+     "h": "How to say “I'm fully booked”",
+     "li": [
+      "Thank you so much for reaching out! I'm fully booked until [date]. My next openings are [option 1] and [option 2]. Want me to hold one for you, or add you to my cancellation list?"
+     ],
+     "t": "How to Tell a Client You're Fully Booked (Message Template)",
+     "d": "A reply for when you're fully booked that keeps the client instead of losing them.",
+     "k": "Fully booked",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "no-show-message",
+     "h": "No-show message: polite but firm",
+     "li": [
+      "Hi [Name], I missed you at your [time] appointment today. I hope everything is okay. As per my policy, a no-show fee of [amount] applies. Reply here when you'd like to rebook."
+     ],
+     "t": "No-Show Client Message Template: Polite but Firm",
+     "d": "What to text a client who missed their appointment, without sounding harsh.",
+     "k": "No-show",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "reschedule-reply",
+     "h": "Reply to a reschedule request",
+     "li": [
+      "No problem, [Name]. I can move you to [option 1] or [option 2]. Which works better? Your original time opens up for someone else once you confirm."
+     ],
+     "t": "How to Reply to a Client Reschedule Request (Template)",
+     "d": "A quick reply to a reschedule request that offers two options and closes the loop.",
+     "k": "Reschedule",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "new-client-questions",
+     "h": "7 questions to ask a new client before the first appointment",
+     "li": [
+      "What service are you booking?",
+      "Have you had it done before?",
+      "Any allergies or sensitivities?",
+      "What result are you hoping for?",
+      "Any photos of what you like?",
+      "Which days and times suit you?",
+      "How did you hear about me?"
+     ],
+     "t": "New Client Intake Questions: 7 Things to Ask Before the First Appointment",
+     "d": "Seven intake questions to ask a new client before their first appointment.",
+     "k": "New clients",
+     "app": 6800187784,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "deposit-policy-wording",
+     "h": "Deposit policy wording",
+     "li": [
+      "To hold your appointment, a [amount] deposit is due at booking. It goes toward your service on the day. Deposits are non-refundable but can move with your booking once, with 24 hours' notice."
+     ],
+     "t": "Booking Deposit Policy Wording for Appointment Businesses",
+     "d": "Clear deposit policy wording you can adapt for your own booking policy.",
+     "k": "Deposits",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "late-client-policy",
+     "h": "Late client policy",
+     "li": [
+      "Running behind? Please text me. I hold appointments for [10] minutes. After that I may need to shorten the service or rebook so the next client starts on time."
+     ],
+     "t": "Late Client Policy Wording (Message Template)",
+     "d": "A late arrival policy that is fair to the client who is late and the one who is next.",
+     "k": "Running late",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    },
+    {
+     "id": "holiday-booking-message",
+     "h": "Holiday booking message to send clients now",
+     "li": [
+      "Holiday spots are filling up! I have [number] openings left before [date]. Reply with your preferred day and I'll hold it for you. My last booking day is [date]."
+     ],
+     "t": "Holiday Booking Message for Clients: Fill Your December Calendar",
+     "d": "A holiday booking message to send your client list in November so December fills early.",
+     "k": "Holiday season",
+     "app": 6800187784,
+     "lay": "script",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "slug": "quick-brain-breaks",
+   "board": "Quick Brain Breaks: Facts & Puzzles",
+   "app": null,
+   "start": "2026-11-14",
+   "every": 4,
+   "ct": "pin-brain-breaks",
+   "title": "Quick Brain Breaks: Gravity Facts, Storm Science, the Rule of 72 and a Number Puzzle",
+   "desc": "Six two-minute brain breaks: gravity facts, how a thunderstorm forms, the Rule of 72, a make-24 number puzzle, a focus warm-up and the habit stacking formula.",
+   "intro": "Six small things to read, solve or try in about two minutes each. Each one comes with a little iPhone game or app on the same theme.",
+   "faq": [
+    [
+     "What is the Rule of 72?",
+     "It is a quick estimate of how long money takes to double: divide 72 by the yearly interest rate. At 6% a year, money doubles in about 12 years."
+    ],
+    [
+     "How does a thunderstorm form?",
+     "Warm, moist air rises and cools into a tall cloud. Ice and water droplets collide inside it and build up electric charge, which is released as lightning, followed by rain and cool downdrafts."
+    ]
+   ],
+   "pins": [
+    {
+     "id": "gravity-facts",
+     "h": "5 gravity facts that sound made up",
+     "li": [
+      "On the Moon you'd weigh about one-sixth of your Earth weight",
+      "Astronauts on the space station still feel about 90% of Earth's gravity; they float because they are in constant free fall",
+      "Jupiter's gravity is about 2.5 times Earth's",
+      "Ocean tides are pulled mostly by the Moon",
+      "Gravity's pull travels at the speed of light"
+     ],
+     "t": "5 Gravity Facts That Sound Made Up (But Are True)",
+     "d": "Five true gravity facts to share at dinner, from the Moon to Jupiter.",
+     "k": "Science facts",
+     "app": 6787641780,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "how-thunderstorms-form",
+     "h": "How a thunderstorm forms, in 4 steps",
+     "li": [
+      "Warm, moist air rises",
+      "It cools and condenses into a towering cloud",
+      "Ice and water droplets collide and build up electric charge",
+      "Lightning flashes; rain and cool downdrafts follow"
+     ],
+     "t": "How a Thunderstorm Forms in 4 Steps (Weather Science for Kids)",
+     "d": "The four steps that turn warm, moist air into a thunderstorm.",
+     "k": "Weather science",
+     "app": 6819697945,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "rule-of-72",
+     "h": "The Rule of 72: how fast money doubles",
+     "li": [
+      "Divide 72 by the yearly interest rate",
+      "At 6%, money doubles in about 12 years",
+      "At 8%, about 9 years",
+      "At 12%, about 6 years",
+      "It is an estimate, not a promise"
+     ],
+     "t": "The Rule of 72 Explained: How Long Money Takes to Double",
+     "d": "The Rule of 72 is a quick way to estimate how long compound interest takes to double your money.",
+     "k": "Money math",
+     "app": 6787609925,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "make-24-number-puzzle",
+     "h": "Brain break: make 24",
+     "li": [
+      "Use 2, 3, 5 and 7 once each",
+      "Add, subtract, multiply or divide",
+      "Make exactly 24",
+      "Stuck? The answer is on the page"
+     ],
+     "t": "Make 24 Number Puzzle: Can You Solve It With 2, 3, 5 and 7?",
+     "d": "A two-minute number puzzle: use 2, 3, 5 and 7 once each to make 24.",
+     "k": "Number puzzle",
+     "app": 6829238551,
+     "lay": "list",
+     "x": "One answer: 3 × 7 + 5 − 2 = 24."
+    },
+    {
+     "id": "four-minute-focus-warm-up",
+     "h": "A 4-minute focus warm-up",
+     "li": [
+      "Minute 1: count down from 100 by sevens",
+      "Minute 2: study your desk, look away, list seven things",
+      "Minute 3: tap a steady beat, then halve the speed",
+      "Minute 4: write the one task you'll start"
+     ],
+     "t": "4-Minute Focus Warm-Up to Do Before Deep Work",
+     "d": "A four-minute warm-up for your attention before you start a block of focused work.",
+     "k": "Focus",
+     "app": 6795713307,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "habit-stacking-formula",
+     "h": "Habit stacking: the one-line formula",
+     "li": [
+      "After I [habit I already do], I will [new habit]",
+      "After I pour coffee, I'll drink a glass of water",
+      "After I brush my teeth, I'll stretch for one minute",
+      "After I park the car, I'll take three slow breaths",
+      "Keep the new habit tiny"
+     ],
+     "t": "Habit Stacking Formula With 3 Examples",
+     "d": "Habit stacking in one line: attach a tiny new habit to one you already do.",
+     "k": "Habits",
+     "app": 6823566932,
+     "lay": "list",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "slug": "new-year-habits-2027",
+   "board": "New Year's Resolutions 2027: Small Habits",
+   "app": null,
+   "start": "2026-11-14",
+   "every": 2,
+   "ct": "pin-new-year-2027",
+   "title": "New Year's Resolutions for 2027: 15 Small Habits You Can Actually Keep",
+   "desc": "Fifteen small New Year's resolutions for 2027 with a simple method for each: drink more water, use your phone less, read the Bible daily, audit subscriptions, sleep on a schedule and more.",
+   "intro": "Big resolutions fail in February. Small ones with a method attached have a chance. Here are fifteen for 2027, each broken into four or five steps you can start on January 1.",
+   "faq": [
+    [
+     "What are good New Year's resolutions for 2027?",
+     "Ones that are small and specific: count water by the bottle, block three apps by default, read one chapter a day, audit subscriptions once in January, or keep the same wake-up time all week."
+    ],
+    [
+     "How do you keep a New Year's resolution?",
+     "Make the first step tiny, attach it to something you already do, and decide in advance what you'll do on the days it goes wrong."
+    ]
+   ],
+   "pins": [
+    {
+     "id": "drink-more-water-2027",
+     "h": "Drink more water in 2027: the bottle method",
+     "li": [
+      "Know your bottle's size",
+      "Count bottles, not ounces",
+      "Refill at fixed moments: waking, lunch, mid-afternoon",
+      "Keep the bottle where you can see it"
+     ],
+     "t": "Drink More Water in 2027: The Bottle Method",
+     "d": "A New Year's water habit that is easy to count: track bottles, not ounces.",
+     "k": "2027 habit",
+     "app": 6806471522,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "less-phone-2027",
+     "h": "Less phone in 2027: block first, allow on purpose",
+     "li": [
+      "Pick the three apps you open without thinking",
+      "Block them by default",
+      "Give yourself a short timed pass when you really need one",
+      "Keep the first hour of the day phone-free"
+     ],
+     "t": "Less Screen Time in 2027: Block First, Allow on Purpose",
+     "d": "A screen time resolution with a method: block your three stickiest apps by default.",
+     "k": "2027 habit",
+     "app": 6795610975,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "read-bible-daily-2027",
+     "h": "Read the Bible daily in 2027: a 10-minute plan for men",
+     "li": [
+      "One passage, explained in plain English",
+      "One practical challenge for the day",
+      "A few minutes of prayer",
+      "Repeat for 90 days"
+     ],
+     "t": "Read the Bible Daily in 2027: A 10-Minute Plan for Men",
+     "d": "A ten-minute daily Bible habit for men: one passage, one challenge, a few minutes of prayer.",
+     "k": "2027 habit",
+     "app": 6794772046,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "understand-the-bible-2027",
+     "h": "Understand the Bible in 2027: one chapter, three questions",
+     "li": [
+      "What does it say?",
+      "What does it mean?",
+      "What will I do about it?",
+      "One chapter a day is enough"
+     ],
+     "t": "Understand the Bible in 2027: One Chapter, Three Questions",
+     "d": "A simple Bible study method for 2027: read one chapter and answer three questions.",
+     "k": "2027 habit",
+     "app": 6820304462,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "subscription-audit-january",
+     "h": "January money reset: audit your subscriptions in 20 minutes",
+     "li": [
+      "List every subscription from your statements",
+      "Mark each one: keep, cancel or downgrade",
+      "Write down every free trial's cancel-by date",
+      "Set a reminder two days before each one"
+     ],
+     "t": "January Money Reset: Audit Your Subscriptions in 20 Minutes",
+     "d": "A twenty-minute subscription audit for January: list, decide, and set cancel-by reminders.",
+     "k": "2027 money",
+     "app": 6787559121,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "quit-vaping-plan-2027",
+     "h": "Quitting vaping in 2027? Plan for the craving",
+     "li": [
+      "Pick a quit date and tell one person",
+      "Write down your three biggest triggers",
+      "Decide now what you'll do when a craving hits",
+      "Delay, drink water, move, breathe",
+      "Track each craving you get through"
+     ],
+     "t": "Quit Vaping in 2027: Plan for the Craving, Not Just the Date",
+     "d": "A quit-vaping plan for the New Year that starts with your triggers and what you'll do when a craving hits.",
+     "k": "2027 plan",
+     "app": 6787461078,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "strength-habit-2027",
+     "h": "A simple strength habit for 2027: three short sessions a week",
+     "li": [
+      "Pick three days and protect them",
+      "Start with weights you can lift with good form",
+      "Log your protein alongside your workouts",
+      "Rest days count",
+      "Check new exercise plans with your prescriber"
+     ],
+     "t": "A Simple Strength Training Habit for 2027: 3 Short Sessions a Week",
+     "d": "A three-day strength routine outline for the New Year, with protein logged alongside.",
+     "k": "2027 habit",
+     "app": 6800233450,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "argue-better-2027",
+     "h": "Argue better in 2027: the pause rule",
+     "li": [
+      "Agree on a pause word in advance",
+      "Take a real break before you continue",
+      "Come back with one sentence: “What I need is…”",
+      "Decide the next step together"
+     ],
+     "t": "A Couples Resolution for 2027: The Pause Rule for Arguments",
+     "d": "A New Year's resolution for couples: agree on a pause word and a way to come back.",
+     "k": "2027 for couples",
+     "app": 6794421070,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "start-the-thing-2027",
+     "h": "Start the thing in 2027: one task, one visible timer",
+     "li": [
+      "Pick one task, not a list",
+      "Shrink the first step until it feels easy",
+      "Set a short timer you can see",
+      "Start before you feel ready"
+     ],
+     "t": "New Year Goals When Starting Is the Hard Part: One Task, One Timer",
+     "d": "A task-starting method for 2027 for anyone who finds beginning harder than doing.",
+     "k": "2027 habit",
+     "app": 6794488304,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "sleep-schedule-2027",
+     "h": "A steadier sleep schedule in 2027",
+     "li": [
+      "Fix your wake-up time first",
+      "Count back to find your bedtime",
+      "Start winding down 30 minutes before",
+      "Do the same four steps every night"
+     ],
+     "t": "A Steadier Sleep Schedule in 2027: Start With Wake-Up Time",
+     "d": "A sleep schedule resolution that starts with one fixed wake-up time.",
+     "k": "2027 habit",
+     "app": 6796299594,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "letter-to-open-dec-31-2027",
+     "h": "Write a letter to open on December 31, 2027",
+     "li": [
+      "Describe an ordinary day right now",
+      "Name one thing you want to change",
+      "Name one thing you hope stays the same",
+      "Seal it and don't peek"
+     ],
+     "t": "Write a Letter to Open on December 31, 2027",
+     "d": "A New Year tradition that takes ten minutes: write to yourself now, open it at the end of 2027.",
+     "k": "2027 tradition",
+     "app": 6792827344,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "kids-daily-learning-2027",
+     "h": "A 10-minute daily learning habit for kids in 2027",
+     "li": [
+      "Same time every day, right after a snack",
+      "A little math, a little reading, a little phonics",
+      "Stop while it is still fun",
+      "Notice effort, not just right answers"
+     ],
+     "t": "A 10-Minute Daily Learning Habit for Kids in 2027",
+     "d": "A short daily math and reading routine for kids that fits after school.",
+     "k": "2027 for families",
+     "app": 6788619891,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "screen-time-budget-2027",
+     "h": "A screen time budget for 2027",
+     "li": [
+      "Set a daily allowance for your stickiest apps",
+      "Go over today, and tomorrow's allowance shrinks",
+      "Check the balance before you scroll",
+      "Review the week every Sunday"
+     ],
+     "t": "A Screen Time Budget for 2027: Borrow From Tomorrow",
+     "d": "Treat screen time like a budget in 2027: overspend today and tomorrow's allowance gets smaller.",
+     "k": "2027 habit",
+     "app": 6792393696,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "parent-medications-2027",
+     "h": "Help a parent keep track of medications in 2027",
+     "li": [
+      "Write one list of every medication and dose",
+      "Use large-text reminders they can read easily",
+      "Agree who gets to see the dose record",
+      "Review the list after every appointment"
+     ],
+     "t": "Help an Aging Parent Keep Track of Medications in 2027",
+     "d": "Four steps for helping an older parent keep track of their medications this year.",
+     "k": "2027 for caregivers",
+     "app": 6796910918,
+     "lay": "list",
+     "x": ""
+    },
+    {
+     "id": "family-emergency-plan-2027",
+     "h": "One-hour New Year task: make your family emergency plan",
+     "li": [
+      "Write down everyone's phone numbers",
+      "Choose two meeting places",
+      "Pick one out-of-town contact",
+      "Save the plan on every phone, offline"
+     ],
+     "t": "One-Hour New Year Task: Make a Family Emergency Plan",
+     "d": "A one-hour job for January: write the family emergency plan you keep meaning to make.",
+     "k": "2027 for families",
+     "app": 6792019825,
+     "lay": "list",
+     "x": ""
+    }
+   ]
+  }
+ ]
+}
