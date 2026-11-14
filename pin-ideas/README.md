@@ -29,3 +29,10 @@ Every idea has a one-page Letter-size PDF at `/printables/<id>.pdf` on the Cloud
 (campaign token `printable-<board>`). The 102 current PDFs are in `printables.zip`; unzip it to `pin-ideas/printables/` before running the
 build so the guide pages get their "Free printable (PDF)" buttons, then copy the PDFs to `site/printables/`.
 `make_printables.py` is the generator (headless Chrome via Playwright plus the `qrcode` package; adjust its font and icon paths).
+
+## App pins and prices
+Rows with `"kind": "app"` are app showcase pins: the image is built from the app's own App Store screenshots (first two from the
+iTunes lookup API) and the guide page shows it under "Meet <app>". There is one per app, released one a day from 2026-11-15.
+Apps with `"free": false` in `apps` cost money on the App Store (six were $2.99 on 2026-11-14 and are planned to go free on Dec 24).
+Pages, printables and pin images say "On the App Store" for those and "Free on the App Store" for the rest; flip the flag when a price changes
+and re-render that app's images and printables.

@@ -66,7 +66,10 @@ try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setT
 
 def idea_html(b, p):
     a = APPS[str(p["app"])]
-    if p["lay"] == "script":
+    free = a.get("free", True)
+    if p.get("kind") == "app":   # app showcase: the image is built from the app's own App Store screenshots
+        body = ""
+    elif p["lay"] == "script":
         body = f"<blockquote>{h(p['li'][0])}</blockquote><button class='copy' type='button'>Copy message</button>"
     elif p["lay"] == "check":
         body = "<ul class='check'>" + "".join(f"<li>{h(x)}</li>" for x in p["li"]) + "</ul>"
@@ -74,14 +77,14 @@ def idea_html(b, p):
         body = "<ol>" + "".join(f"<li>{h(x)}</li>" for x in p["li"]) + "</ol>"
     if p.get("x"):
         body += f"<details><summary>Show the answer</summary><p>{h(p['x'])}</p></details>"
-    if PDF:
+    if PDF and os.path.exists(os.path.join(HERE, "printables", p["id"] + ".pdf")):
         body += f"<p><a class='pdfbtn' href='{PDF}/{h(p['id'])}.pdf'>Free printable (PDF)</a></p>"
     st = store(p["app"], b["ct"])
-    return (f"<section class='idea' id='{h(p['id'])}' style='--a:{a['color']}'><div class='txt'><div class='kick'>{h(p['k'])}</div><h2>{h(p['h'])}</h2>"
+    return (f"<section class='idea' id='{h(p['id'])}' style='--a:{a['color']}'><div class='txt'><div class='kick'>{h(p['k'])}</div><h2>{h(('Meet ' + a['short'] + ': ' + p['h']) if p.get('kind') == 'app' else p['h'])}</h2>"
             f"<p>{h(p['d'])}</p>{body}</div>"
             f"<img class='pinimg' loading='lazy' width='1000' height='1500' src='{IMG}/{h(p['id'])}.jpg' alt='{h(p['t'])}'>"
             f"<div class='app'><img loading='lazy' width='60' height='60' src='{ICON}/{p['app']}.jpg' alt='{h(a['name'])} app icon'>"
-            f"<p><b>{h(a['name'])}</b> is {h(a['line'])}. Made by Honest Little Apps.<br><a class='btn' href='{h(st)}'>Get it free on the App Store</a></p></div></section>")
+            f"<p><b>{h(a['name'])}</b> is {h(a['line'])}. Made by Honest Little Apps.<br><a class='btn' href='{h(st)}'>{'Get it free on the App Store' if free else 'Get it on the App Store'}</a></p></div></section>")
 
 
 def page(b):
@@ -89,7 +92,7 @@ def page(b):
     single = b.get("app")
     color = APPS[str(single)]["color"] if single else "#2b2b2e"
     banner = f"<meta name='apple-itunes-app' content='app-id={single}'>" if single else ""
-    toc = "".join(f"<li><a href='#{h(p['id'])}'>{h(p['h'])}</a></li>" for p in b["pins"])
+    toc = "".join(f"<li><a href='#{h(p['id'])}'>{h(('Meet ' + APPS[str(p['app'])]['short']) if p.get('kind') == 'app' else p['h'])}</a></li>" for p in b["pins"])
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "name": b["title"], "description": b["desc"], "url": url, "isAccessibleForFree": True, "inLanguage": "en",
          "dateModified": today.isoformat(), "publisher": {"@type": "Organization", "name": "Honest Little Apps", "url": BASE + "/"}},
@@ -163,17 +166,17 @@ def main():
     if E("PIN_OUT") and PDF:   # printable index + plain-text summary for AI assistants
         os.makedirs(os.path.join(OUT, "printables"), exist_ok=True)
         pt_, pd_ = "Free Printable Checklists, Prompts and Templates (PDF)", "Free one-page printables from Honest Little Apps: bedtime routine charts, journal and letter prompts, family emergency checklists, client message templates, brain breaks and New Year habit sheets. Letter size, no sign-up."
-        secs = "".join(f"<h2>{h(b['board'])}</h2><ul>" + "".join(f"<li><a href='{PDF}/{h(p['id'])}.pdf'>{h(p['t'])}</a> (PDF)</li>" for p in b["pins"]) + "</ul>" for b in D["boards"])
+        secs = "".join(f"<h2>{h(b['board'])}</h2><ul>" + "".join(f"<li><a href='{PDF}/{h(p['id'])}.pdf'>{h(p['t'])}</a> (PDF)</li>" for p in b["pins"] if p.get("kind") != "app") + "</ul>" for b in D["boards"])
         open(os.path.join(OUT, "printables", "index.html"), "w", encoding="utf-8").write(
             f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{h(pt_)} | Honest Little Apps</title>"
             f"<meta name='description' content='{h(pd_)}'><link rel='canonical' href='{CANON}/printables/'><link rel='icon' href='{HOME}/favicon.png'><style>{CSS}h2{{margin-top:28px}}li{{margin:6px 0}}</style></head>"
             f"<body><div class='w'><header class='top'><a href='{HOME}/'>Honest Little Apps</a> › <a href='{PREFIX}/'>Ideas</a></header><h1>{h(pt_)}</h1><p class='lead'>{h(pd_)}</p>{secs}"
             f"<footer><p>Made by <a href='{HOME}/'>Honest Little Apps</a>, a small iPhone app studio. Each sheet names the app it comes from.</p></footer></div></body></html>")
         urls.append(f"{CANON}/printables/")
-        urls += [f"{CANON}/printables/{p['id']}.pdf" for b in D["boards"] for p in b["pins"]]
+        urls += [f"{CANON}/printables/{p['id']}.pdf" for b in D["boards"] for p in b["pins"] if p.get("kind") != "app"]
         llm = ["# Honest Little Apps: idea lists and free printables", "", "> Short idea lists, checklists and message templates, each paired with one free iPhone app from Honest Little Apps, a small independent app studio. Every idea also has a one-page printable PDF.", "", "## Guides", ""]
         llm += [f"- [{b['title']}]({CANON}/{b['slug']}/): {b['desc']}" for b in D["boards"]]
-        llm += ["", "## Apps mentioned", ""] + [f"- [{a['name']}](https://apps.apple.com/app/id{k}): {a['line'][0].upper() + a['line'][1:]}. Free on the App Store for iPhone." for k, a in APPS.items()]
+        llm += ["", "## Apps mentioned", ""] + [f"- [{a['name']}](https://apps.apple.com/app/id{k}): {a['line'][0].upper() + a['line'][1:]}. {'Free on' if a.get('free', True) else 'On'} the App Store for iPhone." for k, a in APPS.items()]
         llm += ["", "## Printables", "", f"- [All free printable PDFs]({CANON}/printables/)"]
         open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(llm) + "\n")
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls)

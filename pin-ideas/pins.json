@@ -1,5 +1,5 @@
 {
- "rev": 2,
+ "rev": 3,
  "pt": "129123876",
  "base": "https://honestlittleapps.github.io",
  "canonical": "https://honest-little-idea-lists.pages.dev",
@@ -44,7 +44,8 @@
    "short": "RushOrb",
    "color": "#2f6fa6",
    "theme": "dark",
-   "line": "a one-thumb 3D adventure where you switch the weather to clear the path"
+   "line": "a one-thumb 3D adventure where you switch the weather to clear the path",
+   "free": false
   },
   "6787609925": {
    "name": "Cash Empire Clicker",
@@ -142,7 +143,8 @@
    "short": "Brainy Bucks",
    "color": "#5b2a9e",
    "theme": "light",
-   "line": "short daily math, reading and phonics quests for kids, with parent progress notes"
+   "line": "short daily math, reading and phonics quests for kids, with parent progress notes",
+   "free": false
   },
   "6792393696": {
    "name": "Time Debt: Screen Time",
@@ -156,7 +158,8 @@
    "short": "DoseBeacon",
    "color": "#b5560c",
    "theme": "light",
-   "line": "large-text pill reminders for older adults, with a shared dose record for approved family caregivers"
+   "line": "large-text pill reminders for older adults, with a shared dose record for approved family caregivers",
+   "free": false
   },
   "6821770165": {
    "name": "Scrollway: Bible Study Game",
@@ -170,7 +173,8 @@
    "short": "EarnCheck",
    "color": "#1d3f8f",
    "theme": "light",
-   "line": "record shifts, estimate gross pay and compare hours with your pay statement; no bank or employer login"
+   "line": "record shifts, estimate gross pay and compare hours with your pay statement; no bank or employer login",
+   "free": false
   },
   "6808798253": {
    "name": "Cognilo: Brain Training Games",
@@ -219,7 +223,8 @@
    "short": "Number Beasts",
    "color": "#6a2bc4",
    "theme": "dark",
-   "line": "a turn-based number-bond puzzle about making ten and carrying the rest"
+   "line": "a turn-based number-bond puzzle about making ten and carrying the rest",
+   "free": false
   },
   "6814637835": {
    "name": "My Midlife Story: Menopause",
@@ -240,7 +245,8 @@
    "short": "PastRush",
    "color": "#7a4a1a",
    "theme": "light",
-   "line": "history investigations where you order events and weigh sources from case files"
+   "line": "history investigations where you order events and weigh sources from case files",
+   "free": false
   },
   "6820775927": {
    "name": "Lampstep: Bible for Real Life",
@@ -567,6 +573,19 @@
      "x": "",
      "date": "2027-01-09",
      "sz": 142633
+    },
+    {
+     "id": "app-sleepward",
+     "kind": "app",
+     "h": "A four-minute evening reset, with sleep sounds",
+     "li": [],
+     "t": "Sleepward: Bedtime Routine: A four-minute evening reset, with sleep sounds (iPhone App)",
+     "d": "A four-minute evening reset, with sleep sounds. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6796299594,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-17"
     }
    ]
   },
@@ -891,6 +910,19 @@
      "x": "",
      "date": "2027-01-20",
      "sz": 138067
+    },
+    {
+     "id": "app-dear-you",
+     "kind": "app",
+     "h": "Write letters to your future self",
+     "li": [],
+     "t": "Dear You: Daily Letters: Write letters to your future self (iPhone App)",
+     "d": "Write letters to your future self. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6792827344,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-22"
     }
    ]
   },
@@ -1214,6 +1246,45 @@
      "x": "",
      "date": "2027-01-02",
      "sz": 146619
+    },
+    {
+     "id": "app-family-ready",
+     "kind": "app",
+     "h": "Your family emergency plan, offline in your pocket",
+     "li": [],
+     "t": "Family Ready: Emergency Plan: Your family emergency plan, offline in your pocket (iPhone App)",
+     "d": "Your family emergency plan, offline in your pocket. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6792019825,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-23"
+    },
+    {
+     "id": "app-roommend",
+     "kind": "app",
+     "h": "A room-by-room home safety checklist",
+     "li": [],
+     "t": "RoomMend: Safer Home Plans: A room-by-room home safety checklist (iPhone App)",
+     "d": "A room-by-room home safety checklist. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6820106548,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-09"
+    },
+    {
+     "id": "app-dosebeacon",
+     "kind": "app",
+     "h": "Large-text pill reminders, with family in the loop",
+     "li": [],
+     "t": "DoseBeacon: Pill Reminder: Large-text pill reminders, with family in the loop (iPhone App)",
+     "d": "Large-text pill reminders, with family in the loop. These are real screens from the iPhone app.",
+     "k": "iPhone app",
+     "app": 6796910918,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -1468,6 +1539,45 @@
      "x": "",
      "date": "2027-01-12",
      "sz": 144423
+    },
+    {
+     "id": "app-bookingsolved",
+     "kind": "app",
+     "h": "Turn booking requests into calendar events",
+     "li": [],
+     "t": "BookingSolved: Client Booking: Turn booking requests into calendar events (iPhone App)",
+     "d": "Turn booking requests into calendar events. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6800187784,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-28"
+    },
+    {
+     "id": "app-scopebid",
+     "kind": "app",
+     "h": "Estimates and invoices from your iPhone, even offline",
+     "li": [],
+     "t": "ScopeBid: Estimate & Invoice: Estimates and invoices from your iPhone, even offline (iPhone App)",
+     "d": "Estimates and invoices from your iPhone, even offline. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6796729890,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-05"
+    },
+    {
+     "id": "app-earncheck",
+     "kind": "app",
+     "h": "Check your hours against your pay statement",
+     "li": [],
+     "t": "EarnCheck: Shift & Pay Tracker: Check your hours against your pay statement (iPhone App)",
+     "d": "Check your hours against your pay statement. These are real screens from the iPhone app.",
+     "k": "iPhone app",
+     "app": 6798048163,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-19"
     }
    ]
   },
@@ -1712,6 +1822,201 @@
      "x": "",
      "date": "2027-01-15",
      "sz": 146461
+    },
+    {
+     "id": "app-fluxo",
+     "kind": "app",
+     "h": "One tap flips gravity",
+     "li": [],
+     "t": "Fluxo: Gravity Runner: One tap flips gravity (iPhone App)",
+     "d": "One tap flips gravity. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6787641780,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-15"
+    },
+    {
+     "id": "app-cash-empire",
+     "kind": "app",
+     "h": "Build an idle money empire, one tap at a time",
+     "li": [],
+     "t": "Cash Empire Clicker: Build an idle money empire, one tap at a time (iPhone App)",
+     "d": "Build an idle money empire, one tap at a time. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6787609925,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-25"
+    },
+    {
+     "id": "app-sumbriska",
+     "kind": "app",
+     "h": "Flip bridges. Hit every island's number.",
+     "li": [],
+     "t": "Number Puzzles: Sumbriska: Flip bridges. Hit every island's number (iPhone App)",
+     "d": "Flip bridges. Hit every island's number. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6829238551,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-01"
+    },
+    {
+     "id": "app-puffgrove",
+     "kind": "app",
+     "h": "Grow a grove. Shape your creature's habits.",
+     "li": [],
+     "t": "Puffgrove: Grove Creatures: Grow a grove. Shape your creature's habits (iPhone App)",
+     "d": "Grow a grove. Shape your creature's habits. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6823566932,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-04"
+    },
+    {
+     "id": "app-cognilo",
+     "kind": "app",
+     "h": "Five short brain puzzles a day",
+     "li": [],
+     "t": "Cognilo: Brain Training Games: Five short brain puzzles a day (iPhone App)",
+     "d": "Five short brain puzzles a day. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6808798253,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-06"
+    },
+    {
+     "id": "app-skillarena",
+     "kind": "app",
+     "h": "Four minutes of focus training a day",
+     "li": [],
+     "t": "SkillArena: Focus Training: Four minutes of focus training a day (iPhone App)",
+     "d": "Four minutes of focus training a day. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6795713307,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-08"
+    },
+    {
+     "id": "app-scrollway",
+     "kind": "app",
+     "h": "Bible trivia with ten mini games",
+     "li": [],
+     "t": "Scrollway: Bible Study Game: Bible trivia with ten mini games (iPhone App)",
+     "d": "Bible trivia with ten mini games. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6821770165,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "app-attention-age",
+     "kind": "app",
+     "h": "A five-minute focus test, then weekly practice",
+     "li": [],
+     "t": "Attention Age: Focus Test: A five-minute focus test, then weekly practice (iPhone App)",
+     "d": "A five-minute focus test, then weekly practice. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6795311726,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "app-asterfold",
+     "kind": "app",
+     "h": "See where the sun will set from where you stand",
+     "li": [],
+     "t": "Asterfold: Sunset Planner: See where the sun will set from where you stand (iPhone App)",
+     "d": "See where the sun will set from where you stand. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6806044403,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-13"
+    },
+    {
+     "id": "app-body-unpacked",
+     "kind": "app",
+     "h": "Follow a food into the body and see what the evidence says",
+     "li": [],
+     "t": "Body Unpacked: Health Atlas: Follow a food into the body and see what the evidence says (iPhone App)",
+     "d": "Follow a food into the body and see what the evidence says. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6819135509,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-14"
+    },
+    {
+     "id": "app-sumthread",
+     "kind": "app",
+     "h": "Trace one path through every tile",
+     "li": [],
+     "t": "Sumthread: Trace one path through every tile (iPhone App)",
+     "d": "Trace one path through every tile. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6829816144,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-15"
+    },
+    {
+     "id": "app-rushorb",
+     "kind": "app",
+     "h": "Switch the weather to clear the path",
+     "li": [],
+     "t": "RushOrb: Storm Atlas: Switch the weather to clear the path (iPhone App)",
+     "d": "Switch the weather to clear the path. These are real screens from the iPhone app.",
+     "k": "iPhone app",
+     "app": 6819697945,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "app-brainy-bucks",
+     "kind": "app",
+     "h": "Daily math and reading quests for kids",
+     "li": [],
+     "t": "Brainy Bucks: Math & Reading: Daily math and reading quests for kids (iPhone App)",
+     "d": "Daily math and reading quests for kids. These are real screens from the iPhone app.",
+     "k": "iPhone app",
+     "app": 6788619891,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-17"
+    },
+    {
+     "id": "app-number-beasts",
+     "kind": "app",
+     "h": "A number-bond puzzle about making ten",
+     "li": [],
+     "t": "Number Beasts: Bond Lab: A number-bond puzzle about making ten (iPhone App)",
+     "d": "A number-bond puzzle about making ten. These are real screens from the iPhone app.",
+     "k": "iPhone app",
+     "app": 6817125699,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "app-pastrush",
+     "kind": "app",
+     "h": "Solve history cases by weighing the sources",
+     "li": [],
+     "t": "PastRush: History Detective: Solve history cases by weighing the sources (iPhone App)",
+     "d": "Solve history cases by weighing the sources. These are real screens from the iPhone app.",
+     "k": "iPhone app",
+     "app": 6818795908,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -2277,6 +2582,188 @@
      "x": "",
      "date": "2027-01-03",
      "sz": 131409
+    },
+    {
+     "id": "app-focuspass",
+     "kind": "app",
+     "h": "Block distracting apps. Open them with a timed Pass.",
+     "li": [],
+     "t": "FocusPass: App Blocker: Block distracting apps. Open them with a timed Pass (iPhone App)",
+     "d": "Block distracting apps. Open them with a timed Pass. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6795610975,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-16"
+    },
+    {
+     "id": "app-dropkin",
+     "kind": "app",
+     "h": "Track water by the bottle you actually carry",
+     "li": [],
+     "t": "Dropkin: Water Reminder: Track water by the bottle you actually carry (iPhone App)",
+     "d": "Track water by the bottle you actually carry. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6806471522,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-18"
+    },
+    {
+     "id": "app-forged",
+     "kind": "app",
+     "h": "A 90-day Bible plan for men, ten minutes a day",
+     "li": [],
+     "t": "FORGED: Daily Bible for Men: A 90-day Bible plan for men, ten minutes a day (iPhone App)",
+     "d": "A 90-day Bible plan for men, ten minutes a day. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6794772046,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-19"
+    },
+    {
+     "id": "app-unfight",
+     "kind": "app",
+     "h": "Pause the argument. Find clearer words.",
+     "li": [],
+     "t": "UnFight: Couples & Marriage: Pause the argument. Find clearer words (iPhone App)",
+     "d": "Pause the argument. Find clearer words. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6794421070,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-20"
+    },
+    {
+     "id": "app-now",
+     "kind": "app",
+     "h": "Pick one task. Start the timer.",
+     "li": [],
+     "t": "Now: ADHD Task Starter: Pick one task. Start the timer (iPhone App)",
+     "d": "Pick one task. Start the timer. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6794488304,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-21"
+    },
+    {
+     "id": "app-wayfold",
+     "kind": "app",
+     "h": "Understand the Bible, one chapter at a time",
+     "li": [],
+     "t": "Wayfold: Understand the Bible: Understand the Bible, one chapter at a time (iPhone App)",
+     "d": "Understand the Bible, one chapter at a time. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6820304462,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-24"
+    },
+    {
+     "id": "app-moneyshield",
+     "kind": "app",
+     "h": "Never miss a free trial's cancel-by date",
+     "li": [],
+     "t": "MoneyShield: Sub Tracker: Never miss a free trial's cancel-by date (iPhone App)",
+     "d": "Never miss a free trial's cancel-by date. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6787559121,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-26"
+    },
+    {
+     "id": "app-sturdy",
+     "kind": "app",
+     "h": "Strength training and protein, planned around GLP-1",
+     "li": [],
+     "t": "Sturdy: Strength on GLP-1: Strength training and protein, planned around GLP-1 (iPhone App)",
+     "d": "Strength training and protein, planned around GLP-1. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6800233450,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-27"
+    },
+    {
+     "id": "app-lampstep",
+     "kind": "app",
+     "h": "A Bible verse for what today actually holds",
+     "li": [],
+     "t": "Lampstep: Bible for Real Life: A Bible verse for what today actually holds (iPhone App)",
+     "d": "A Bible verse for what today actually holds. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6820775927,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "app-time-debt",
+     "kind": "app",
+     "h": "Extra screen time today is borrowed from tomorrow",
+     "li": [],
+     "t": "Time Debt: Screen Time: Extra screen time today is borrowed from tomorrow (iPhone App)",
+     "d": "Extra screen time today is borrowed from tomorrow. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6792393696,
+     "lay": "show",
+     "x": "",
+     "date": "2026-11-30"
+    },
+    {
+     "id": "app-cravebreaker",
+     "kind": "app",
+     "h": "A plan for the craving, right when it hits",
+     "li": [],
+     "t": "CraveBreaker: Quit Vaping: A plan for the craving, right when it hits (iPhone App)",
+     "d": "A plan for the craving, right when it hits. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6787461078,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-02"
+    },
+    {
+     "id": "app-my-midlife-story",
+     "kind": "app",
+     "h": "Track symptoms. Bring a one-page summary to your doctor.",
+     "li": [],
+     "t": "My Midlife Story: Menopause: Track symptoms. Bring a one-page summary to your doctor (iPhone App)",
+     "d": "Track symptoms. Bring a one-page summary to your doctor. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6814637835,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-03"
+    },
+    {
+     "id": "app-ninefruit",
+     "kind": "app",
+     "h": "The fruit of the Spirit, in small daily steps",
+     "li": [],
+     "t": "Ninefruit: Fruit of the Spirit: The fruit of the Spirit, in small daily steps (iPhone App)",
+     "d": "The fruit of the Spirit, in small daily steps. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6820778195,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-07"
+    },
+    {
+     "id": "app-secondyes",
+     "kind": "app",
+     "h": "Turn a good first date into a planned second one",
+     "li": [],
+     "t": "SecondYes: Second Date Planner: Turn a good first date into a planned second one (iPhone App)",
+     "d": "Turn a good first date into a planned second one. These are real screens from the iPhone app, which is free to download.",
+     "k": "iPhone app",
+     "app": 6806461390,
+     "lay": "show",
+     "x": "",
+     "date": "2026-12-10"
     }
    ]
   }

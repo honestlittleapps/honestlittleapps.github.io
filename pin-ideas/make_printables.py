@@ -54,7 +54,7 @@ li.t b{{min-width:44pt;color:{c}}}li.t i{{font-style:normal;color:#8a8a92;font-s
             f"<div class='top'><span>{h(p['k'] or b['board'])}</span><span>Free printable</span></div><h1>{h(p['h'])}</h1><p class='sub'>{h(p['d'])}</p>"
             f"<div class='mid'>{body(p)}</div>"
             f"<div class='foot'><a href='{h(store)}'>{qr(store)}</a><img src='file:///home/claude/pinwork/icons_small/{p['app']}.jpg'>"
-            f"<p><b>{h(a['name'])}</b><br>{h(a['line'][0].upper() + a['line'][1:])}. Free on the App Store for iPhone: scan the code or <a href='{h(store)}'>tap here</a>.<br>"
+            f"<p><b>{h(a['name'])}</b><br>{h(a['line'][0].upper() + a['line'][1:])}. {'Free on' if a.get('free', True) else 'On'} the App Store for iPhone: scan the code or <a href='{h(store)}'>tap here</a>.<br>"
             f"More free printables from Honest Little Apps: <a href='{guide}'>{guide.replace('https://', '')}</a></p></div></body></html>")
 
 only = set(sys.argv[2:])
@@ -64,6 +64,7 @@ with sync_playwright() as pw:
     for b in D["boards"]:
         for p in b["pins"]:
             if only and p["id"] not in only: continue
+            if p.get("kind") == "app": continue
             f = f"{W}/tmp_{p['id']}.html"; open(f, "w", encoding="utf-8").write(page(b, p))
             pg.goto("file://" + f); pg.evaluate("document.fonts.ready")
             if pg.evaluate("document.body.scrollHeight > document.body.clientHeight + 2"): over.append(p["id"])
