@@ -1,6 +1,7 @@
 {
  "pt": "129123876",
  "base": "https://honestlittleapps.github.io",
+ "canonical": "https://honest-little-idea-lists.pages.dev",
  "apps": {
   "6796299594": {
    "name": "Sleepward: Bedtime Routine",
@@ -155,6 +156,111 @@
    "color": "#b5560c",
    "theme": "light",
    "line": "large-text pill reminders for older adults, with a shared dose record for approved family caregivers"
+  },
+  "6821770165": {
+   "name": "Scrollway: Bible Study Game",
+   "short": "Scrollway",
+   "color": "#1b2d5c",
+   "theme": "dark",
+   "line": "a Bible trivia and quiz game with ten mini games and short lessons; offline, no account, no ads"
+  },
+  "6798048163": {
+   "name": "EarnCheck: Shift & Pay Tracker",
+   "short": "EarnCheck",
+   "color": "#1d3f8f",
+   "theme": "light",
+   "line": "record shifts, estimate gross pay and compare hours with your pay statement; no bank or employer login"
+  },
+  "6808798253": {
+   "name": "Cognilo: Brain Training Games",
+   "short": "Cognilo",
+   "color": "#b4651a",
+   "theme": "light",
+   "line": "a daily set of five short brain puzzles for adults across memory, logic and attention"
+  },
+  "6796729890": {
+   "name": "ScopeBid: Estimate & Invoice",
+   "short": "ScopeBid",
+   "color": "#1d3a6e",
+   "theme": "light",
+   "line": "contractor estimates and invoices from an iPhone, even offline, for independent service pros"
+  },
+  "6829816144": {
+   "name": "Sumthread",
+   "short": "Sumthread",
+   "color": "#1f6f73",
+   "theme": "dark",
+   "line": "a number-path puzzle where you trace one continuous path through every tile"
+  },
+  "6820778195": {
+   "name": "Ninefruit: Fruit of the Spirit",
+   "short": "Ninefruit",
+   "color": "#3a2470",
+   "theme": "light",
+   "line": "turns Galatians 5:22-23 into small practical steps for daily life"
+  },
+  "6819135509": {
+   "name": "Body Unpacked: Health Atlas",
+   "short": "Body Unpacked",
+   "color": "#8f1d24",
+   "theme": "light",
+   "line": "interactive health education that follows a food or nutrient into the body and explains the evidence"
+  },
+  "6820106548": {
+   "name": "RoomMend: Safer Home Plans",
+   "short": "RoomMend",
+   "color": "#1d6a62",
+   "theme": "light",
+   "line": "a room-by-room home checklist and fix planner, with large buttons, for your home or a parent's"
+  },
+  "6817125699": {
+   "name": "Number Beasts: Bond Lab",
+   "short": "Number Beasts",
+   "color": "#6a2bc4",
+   "theme": "dark",
+   "line": "a turn-based number-bond puzzle about making ten and carrying the rest"
+  },
+  "6814637835": {
+   "name": "My Midlife Story: Menopause",
+   "short": "My Midlife Story",
+   "color": "#145e56",
+   "theme": "light",
+   "line": "a private menopause and perimenopause symptom tracker that produces a one-page summary for doctor visits; no account"
+  },
+  "6806461390": {
+   "name": "SecondYes: Second Date Planner",
+   "short": "SecondYes",
+   "color": "#7a1f8a",
+   "theme": "light",
+   "line": "turn a good first date into a planned second date with one private invitation"
+  },
+  "6818795908": {
+   "name": "PastRush: History Detective",
+   "short": "PastRush",
+   "color": "#7a4a1a",
+   "theme": "light",
+   "line": "history investigations where you order events and weigh sources from case files"
+  },
+  "6820775927": {
+   "name": "Lampstep: Bible for Real Life",
+   "short": "Lampstep",
+   "color": "#23356e",
+   "theme": "dark",
+   "line": "a daily Bible verse app that applies Scripture to everyday situations such as work conflict or a hard conversation"
+  },
+  "6806044403": {
+   "name": "Asterfold: Sunset Planner",
+   "short": "Asterfold",
+   "color": "#c2531a",
+   "theme": "light",
+   "line": "shows where the sun will set from your viewpoint, plans the evening and records the sky"
+  },
+  "6795311726": {
+   "name": "Attention Age: Focus Test",
+   "short": "Attention Age",
+   "color": "#0e7490",
+   "theme": "light",
+   "line": "a five-minute set of attention challenges that gives a focus baseline and weekly practice"
   }
  },
  "boards": [
@@ -194,7 +300,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 138235
     },
     {
      "id": "thirty-minute-wind-down",
@@ -211,7 +318,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 143285
     },
     {
      "id": "screen-free-before-bed",
@@ -234,7 +342,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 138268
     },
     {
      "id": "bedroom-reset-checklist",
@@ -253,7 +362,8 @@
      "app": 6796299594,
      "lay": "check",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 126822
     },
     {
      "id": "brain-dump-before-bed",
@@ -270,7 +380,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 126676
     },
     {
      "id": "sunday-night-reset",
@@ -289,7 +400,8 @@
      "app": 6796299594,
      "lay": "check",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 135172
     },
     {
      "id": "after-work-shutdown",
@@ -305,7 +417,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 140740
     },
     {
      "id": "sleep-sounds-to-try",
@@ -323,7 +436,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 129913
     },
     {
      "id": "bedtime-from-wake-time",
@@ -340,7 +454,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 149868
     },
     {
      "id": "bedtime-routine-chart",
@@ -358,7 +473,99 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 127474
+    },
+    {
+     "id": "winter-evening-routine",
+     "h": "A winter evening routine for dark afternoons",
+     "li": [
+      "Lights on warm and low after sunset",
+      "A hot drink without caffeine",
+      "Ten minutes of tidying",
+      "Screens down, book out",
+      "The same bedtime you keep in summer"
+     ],
+     "t": "Winter Evening Routine: 5 Steps for Dark Afternoons",
+     "d": "A cosy winter evening routine for the months when it is dark by five.",
+     "k": "Winter routine",
+     "app": 6796299594,
+     "lay": "list",
+     "x": "",
+     "date": "2026-11-29",
+     "sz": 141438
+    },
+    {
+     "id": "december-evening-reset",
+     "h": "December reset: an evening routine for the busiest month",
+     "li": [
+      "Write tomorrow's three must-dos",
+      "Lay out gifts, bags or outfits tonight",
+      "Do a four-minute reset before you sit down",
+      "Keep one screen-free half hour"
+     ],
+     "t": "December Reset: An Evening Routine for the Busiest Month",
+     "d": "A short December evening routine so the busy season doesn't follow you to bed.",
+     "k": "December reset",
+     "app": 6796299594,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-05",
+     "sz": 146808
+    },
+    {
+     "id": "night-before-big-day",
+     "h": "A bedtime routine for the night before a big day",
+     "li": [
+      "Pack everything and leave it by the door",
+      "Write the plan and the backup plan",
+      "Set two alarms",
+      "Do your normal routine, nothing new"
+     ],
+     "t": "Bedtime Routine for the Night Before a Big Day",
+     "d": "Four steps for the night before an interview, exam, trip or early start.",
+     "k": "Big day",
+     "app": 6796299594,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-15",
+     "sz": 138571
+    },
+    {
+     "id": "january-evening-reset",
+     "h": "January reset: rebuild your evening routine in a week",
+     "li": [
+      "Days 1-2: fix your wake-up time",
+      "Days 3-4: add a four-minute reset",
+      "Days 5-6: screens down 30 minutes before bed",
+      "Day 7: write the routine down"
+     ],
+     "t": "January Reset: Rebuild Your Evening Routine in 7 Days",
+     "d": "A seven-day January reset for your evenings, one small change at a time.",
+     "k": "January reset",
+     "app": 6796299594,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-29",
+     "sz": 141578
+    },
+    {
+     "id": "parents-evening-routine",
+     "h": "An evening routine for parents after the kids are in bed",
+     "li": [
+      "Ten-minute tidy with a timer on",
+      "Tomorrow's lunches and bags",
+      "Fifteen minutes that are just yours",
+      "Lights low, phone charging outside the bedroom"
+     ],
+     "t": "Evening Routine for Parents After the Kids Are in Bed",
+     "d": "A realistic evening routine for parents: tidy, prep, a little time for yourself, then wind down.",
+     "k": "For parents",
+     "app": 6796299594,
+     "lay": "list",
+     "x": "",
+     "date": "2027-01-09",
+     "sz": 142633
     }
    ]
   },
@@ -399,7 +606,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 136642
     },
     {
      "id": "new-years-eve-letter-prompts",
@@ -424,7 +632,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 153325
     },
     {
      "id": "letter-to-open-in-one-year",
@@ -445,7 +654,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 147537
     },
     {
      "id": "letter-for-a-hard-day",
@@ -463,7 +673,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 142771
     },
     {
      "id": "birthday-letter-to-yourself",
@@ -484,7 +695,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 134371
     },
     {
      "id": "three-line-daily-letter",
@@ -500,7 +712,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 122820
     },
     {
      "id": "when-to-open-your-letter",
@@ -518,7 +731,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 134144
     },
     {
      "id": "journal-prompts-dont-know-what-to-write",
@@ -541,7 +755,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 151593
     },
     {
      "id": "end-of-year-reflection-questions",
@@ -562,7 +777,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 145408
     },
     {
      "id": "gratitude-letter-prompts",
@@ -580,7 +796,100 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 135553
+    },
+    {
+     "id": "christmas-letter-to-future-self",
+     "h": "Christmas letter to your future self: what to capture this year",
+     "li": [
+      "Who was at the table",
+      "What everyone laughed about",
+      "The gift that meant the most",
+      "What you want next Christmas to feel like"
+     ],
+     "t": "Christmas Letter to Your Future Self: 4 Things to Capture",
+     "d": "A Christmas tradition that takes ten minutes: write this year down and open it next December.",
+     "k": "Christmas tradition",
+     "app": 6792827344,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-12",
+     "sz": 149398
+    },
+    {
+     "id": "word-of-the-year-2027",
+     "h": "Word of the year 2027: five questions to find yours",
+     "li": [
+      "What do I want more of?",
+      "What do I want less of?",
+      "What did 2026 teach me?",
+      "How do I want to feel next December?",
+      "Which one word holds all of that?"
+     ],
+     "t": "Word of the Year 2027: 5 Questions to Find Yours",
+     "d": "Five journal questions that lead you to a word of the year for 2027.",
+     "k": "Word of the year",
+     "app": 6792827344,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-20",
+     "sz": 144988
+    },
+    {
+     "id": "vision-board-prompts-2027",
+     "h": "2027 vision board prompts: write it before you make it",
+     "li": [
+      "Home: what does a good morning look like?",
+      "Work: what would make me proud?",
+      "Health: what do I want to be able to do?",
+      "People: who do I want closer?",
+      "Money: what would feel like enough?"
+     ],
+     "t": "2027 Vision Board Prompts: 5 Questions to Answer First",
+     "d": "Five journal prompts to answer before you make a 2027 vision board.",
+     "k": "Vision board",
+     "app": 6792827344,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-26",
+     "sz": 150439
+    },
+    {
+     "id": "january-1-letter",
+     "h": "A letter to yourself on January 1",
+     "li": [
+      "What I'm hoping for this year",
+      "What I'm nervous about",
+      "What I'll do when it gets hard",
+      "What I want to remember from today"
+     ],
+     "t": "January 1 Letter to Yourself: 4 Prompts for the New Year",
+     "d": "Four prompts for a New Year's Day letter to yourself.",
+     "k": "New Year's Day",
+     "app": 6792827344,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-30",
+     "sz": 135094
+    },
+    {
+     "id": "monthly-check-in-letter",
+     "h": "Monthly check-in letter: four questions for the last day of the month",
+     "li": [
+      "What went well?",
+      "What was hard?",
+      "What did I learn?",
+      "What is one thing for next month?"
+     ],
+     "t": "Monthly Check-In Journal Prompts: 4 Questions for the End of the Month",
+     "d": "A four-question monthly check-in you can write as a short letter to yourself.",
+     "k": "Monthly review",
+     "app": 6792827344,
+     "lay": "list",
+     "x": "",
+     "date": "2027-01-20",
+     "sz": 138067
     }
    ]
   },
@@ -623,7 +932,8 @@
      "app": 6792019825,
      "lay": "check",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 152432
     },
     {
      "id": "family-emergency-card",
@@ -642,7 +952,8 @@
      "app": 6792019825,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 137212
     },
     {
      "id": "family-meeting-places",
@@ -659,7 +970,8 @@
      "app": 6792019825,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 142289
     },
     {
      "id": "72-hour-kit-checklist",
@@ -680,7 +992,8 @@
      "app": 6792019825,
      "lay": "check",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 129474
     },
     {
      "id": "winter-car-emergency-kit",
@@ -701,7 +1014,8 @@
      "app": 6792019825,
      "lay": "check",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 116503
     },
     {
      "id": "power-outage-first-10-minutes",
@@ -720,7 +1034,8 @@
      "app": 6792019825,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 143982
     },
     {
      "id": "emergency-plan-aging-parents",
@@ -741,7 +1056,8 @@
      "app": 6792019825,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 144057
     },
     {
      "id": "teach-kids-emergency-basics",
@@ -759,7 +1075,8 @@
      "app": 6792019825,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 131861
     },
     {
      "id": "pet-emergency-checklist",
@@ -778,7 +1095,8 @@
      "app": 6792019825,
      "lay": "check",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 128621
     },
     {
      "id": "home-fire-escape-plan",
@@ -796,7 +1114,105 @@
      "app": 6792019825,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 137737
+    },
+    {
+     "id": "winter-storm-checklist",
+     "h": "Winter storm checklist: before the first snow",
+     "li": [
+      "Three days of food and water",
+      "Flashlights and spare batteries",
+      "A way to stay warm without power",
+      "Medications refilled",
+      "Phones and power banks charged",
+      "Shovel, salt and ice scraper ready"
+     ],
+     "t": "Winter Storm Checklist: 6 Things to Do Before the First Snow",
+     "d": "A six-item winter storm checklist to finish before the first big snowfall.",
+     "k": "Winter storm",
+     "app": 6792019825,
+     "lay": "check",
+     "x": "",
+     "date": "2026-11-30",
+     "sz": 143053
+    },
+    {
+     "id": "space-heater-safety",
+     "h": "Space heater safety checklist",
+     "li": [
+      "Keep it three feet from anything that can burn",
+      "Plug it straight into the wall, never a power strip",
+      "Set it on a flat, level floor",
+      "Turn it off when you leave the room or go to sleep"
+     ],
+     "t": "Space Heater Safety Checklist: 4 Rules for Winter",
+     "d": "Four space heater safety rules worth repeating to everyone in the house.",
+     "k": "Fire safety",
+     "app": 6792019825,
+     "lay": "check",
+     "x": "",
+     "date": "2026-12-07",
+     "sz": 149846
+    },
+    {
+     "id": "holiday-travel-emergency-checklist",
+     "h": "Holiday travel emergency checklist",
+     "li": [
+      "Share your route and arrival time",
+      "Winter kit in the trunk",
+      "Phone charger in the car",
+      "Emergency contacts written on paper",
+      "Keep the tank at least half full"
+     ],
+     "t": "Holiday Road Trip Emergency Checklist for Families",
+     "d": "Five things to do before a winter holiday road trip.",
+     "k": "Holiday travel",
+     "app": 6792019825,
+     "lay": "check",
+     "x": "",
+     "date": "2026-12-14",
+     "sz": 134573
+    },
+    {
+     "id": "babysitter-emergency-sheet",
+     "h": "Babysitter emergency sheet: what to leave on the fridge",
+     "li": [
+      "Your address, written out in full",
+      "Both parents' phone numbers",
+      "A nearby neighbour or relative",
+      "Allergies and medications",
+      "Where the first aid kit and flashlight are",
+      "Alarm and door instructions"
+     ],
+     "t": "Babysitter Emergency Information Sheet: 6 Things to Write Down",
+     "d": "What to write on a babysitter or house sitter emergency sheet before you go out.",
+     "k": "For sitters",
+     "app": 6792019825,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-22",
+     "sz": 151708
+    },
+    {
+     "id": "january-safety-reset",
+     "h": "New Year safety reset: six things to check in January",
+     "li": [
+      "Test smoke and carbon monoxide alarms",
+      "Replace flashlight batteries",
+      "Rotate food and water in the kit",
+      "Update phone numbers on the family card",
+      "Check medication expiry dates",
+      "Review the meeting places with the kids"
+     ],
+     "t": "New Year Home Safety Reset: 6 Things to Check in January",
+     "d": "A six-item home safety reset to do once every January.",
+     "k": "January reset",
+     "app": 6792019825,
+     "lay": "check",
+     "x": "",
+     "date": "2027-01-02",
+     "sz": 146619
     }
    ]
   },
@@ -833,7 +1249,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 138569
     },
     {
      "id": "cancellation-policy-wording",
@@ -847,7 +1264,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 151856
     },
     {
      "id": "appointment-reminder-text",
@@ -861,7 +1279,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 131484
     },
     {
      "id": "fully-booked-message",
@@ -875,7 +1294,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 146543
     },
     {
      "id": "no-show-message",
@@ -889,7 +1309,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 143899
     },
     {
      "id": "reschedule-reply",
@@ -903,7 +1324,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 140838
     },
     {
      "id": "new-client-questions",
@@ -923,7 +1345,8 @@
      "app": 6800187784,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 144264
     },
     {
      "id": "deposit-policy-wording",
@@ -937,7 +1360,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 144567
     },
     {
      "id": "late-client-policy",
@@ -951,7 +1375,8 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 135923
     },
     {
      "id": "holiday-booking-message",
@@ -965,7 +1390,83 @@
      "app": 6800187784,
      "lay": "script",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 148265
+    },
+    {
+     "id": "thank-you-after-appointment",
+     "h": "Thank-you message after an appointment",
+     "li": [
+      "Thank you for coming in today, [Name]! I hope you love your [service]. If anything isn't quite right, tell me within [3] days and I'll fix it. Ready to book your next visit? Just reply here."
+     ],
+     "t": "Thank-You Message to Send Clients After an Appointment (Template)",
+     "d": "A short thank-you text for clients that also invites the next booking.",
+     "k": "After the visit",
+     "app": 6800187784,
+     "lay": "script",
+     "x": "",
+     "date": "2026-12-02",
+     "sz": 156061
+    },
+    {
+     "id": "ask-for-a-review-message",
+     "h": "How to ask a client for a review",
+     "li": [
+      "Hi [Name], I loved having you in! If you have a minute, a short review would mean a lot to my small business: [link]. Thank you so much!"
+     ],
+     "t": "How to Ask a Client for a Review (Message Template)",
+     "d": "A friendly, low-pressure way to ask a happy client for a review.",
+     "k": "Reviews",
+     "app": 6800187784,
+     "lay": "script",
+     "x": "",
+     "date": "2026-12-11",
+     "sz": 133720
+    },
+    {
+     "id": "price-increase-message",
+     "h": "Price increase announcement message",
+     "li": [
+      "Hi [Name], a quick heads-up: from [date], my prices will increase slightly to keep up with rising costs. [Service] will be [new price]. Thank you for your support. I can't wait to see you at your next appointment!"
+     ],
+     "t": "Price Increase Announcement Message for Clients (Template)",
+     "d": "Wording for a price increase notice that is clear, short and kind.",
+     "k": "New prices",
+     "app": 6800187784,
+     "lay": "script",
+     "x": "",
+     "date": "2026-12-18",
+     "sz": 146534
+    },
+    {
+     "id": "january-openings-message",
+     "h": "January openings message",
+     "li": [
+      "Happy New Year, [Name]! My January calendar is open, and the first two weeks still have space. Reply with a day that suits you and I'll get you booked."
+     ],
+     "t": "January Booking Message for Clients: Fill the Slow Weeks",
+     "d": "A New Year message to send your client list when January bookings are slow.",
+     "k": "January",
+     "app": 6800187784,
+     "lay": "script",
+     "x": "",
+     "date": "2026-12-27",
+     "sz": 142948
+    },
+    {
+     "id": "rebooking-reminder-message",
+     "h": "Rebooking reminder message",
+     "li": [
+      "Hi [Name], it has been [6] weeks since your last [service], so you're due for a refresh. I have [option 1] or [option 2] open. Want me to save one for you?"
+     ],
+     "t": "Rebooking Reminder Message for Clients (Template)",
+     "d": "A rebooking reminder that offers two times and makes yes easy.",
+     "k": "Rebooking",
+     "app": 6800187784,
+     "lay": "script",
+     "x": "",
+     "date": "2027-01-12",
+     "sz": 144423
     }
    ]
   },
@@ -1006,7 +1507,8 @@
      "app": 6787641780,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 158988
     },
     {
      "id": "how-thunderstorms-form",
@@ -1023,7 +1525,8 @@
      "app": 6819697945,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 146419
     },
     {
      "id": "rule-of-72",
@@ -1041,7 +1544,8 @@
      "app": 6787609925,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 127694
     },
     {
      "id": "make-24-number-puzzle",
@@ -1058,7 +1562,8 @@
      "app": 6829238551,
      "lay": "list",
      "x": "One answer: 3 × 7 + 5 − 2 = 24.",
-     "rss": false
+     "rss": false,
+     "sz": 112992
     },
     {
      "id": "four-minute-focus-warm-up",
@@ -1075,7 +1580,8 @@
      "app": 6795713307,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 139362
     },
     {
      "id": "habit-stacking-formula",
@@ -1093,7 +1599,118 @@
      "app": 6823566932,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 135655
+    },
+    {
+     "id": "memory-story-trick",
+     "h": "Memory trick: remember a list with a story",
+     "li": [
+      "Picture the first item doing something silly",
+      "Link it to the next item",
+      "Keep the chain going",
+      "Replay the story at the shop"
+     ],
+     "t": "Memory Trick: Remember a Shopping List With a Story",
+     "d": "The link method: turn a list into a silly story so it is easier to recall.",
+     "k": "Memory",
+     "app": 6808798253,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-01",
+     "sz": 127145
+    },
+    {
+     "id": "number-bonds-to-ten",
+     "h": "Number bonds to 10: the five pairs to know",
+     "li": [
+      "1 and 9",
+      "2 and 8",
+      "3 and 7",
+      "4 and 6",
+      "5 and 5"
+     ],
+     "t": "Number Bonds to 10: The 5 Pairs Every Kid Should Know",
+     "d": "The five number pairs that make ten, on one card for the fridge.",
+     "k": "Kids' math",
+     "app": 6817125699,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-09",
+     "sz": 93813
+    },
+    {
+     "id": "check-a-historical-source",
+     "h": "How historians check a source: four questions",
+     "li": [
+      "Who made it?",
+      "When, and how close to the event?",
+      "Why was it made?",
+      "Does another source agree?"
+     ],
+     "t": "How to Check a Historical Source: 4 Questions for Students",
+     "d": "Four questions historians ask before they trust a source.",
+     "k": "History skills",
+     "app": 6818795908,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-17",
+     "sz": 125917
+    },
+    {
+     "id": "bible-trivia-dinner-table",
+     "h": "Bible trivia: five questions for the dinner table",
+     "li": [
+      "How many books are in the Bible?",
+      "Who built the ark?",
+      "How many disciples did Jesus choose?",
+      "Which book comes first in the New Testament?",
+      "What is the shortest verse?"
+     ],
+     "t": "Bible Trivia for Families: 5 Questions for the Dinner Table",
+     "d": "Five Bible trivia questions to ask at dinner. Answers are on the page.",
+     "k": "Bible trivia",
+     "app": 6821770165,
+     "lay": "list",
+     "x": "Answers: 66 in the Protestant Bible; Noah; twelve; Matthew; “Jesus wept” (John 11:35).",
+     "date": "2026-12-24",
+     "sz": 130588
+    },
+    {
+     "id": "golden-hour-explained",
+     "h": "Golden hour, explained in four facts",
+     "li": [
+      "It is roughly the hour after sunrise and before sunset",
+      "The sun is low, so its light passes through more air",
+      "Blue light scatters away, leaving warm tones",
+      "Shadows turn long and soft"
+     ],
+     "t": "What Is Golden Hour? 4 Facts About the Best Light of the Day",
+     "d": "Why the light turns warm and soft near sunrise and sunset.",
+     "k": "Sky facts",
+     "app": 6806044403,
+     "lay": "list",
+     "x": "",
+     "date": "2027-01-06",
+     "sz": 132860
+    },
+    {
+     "id": "where-a-sip-of-water-goes",
+     "h": "Where a sip of water goes: four stops",
+     "li": [
+      "Mouth and throat: swallowed in about a second",
+      "Stomach: passes through quickly when it is empty",
+      "Small intestine: most of it is absorbed here",
+      "Kidneys: balance what stays and what goes"
+     ],
+     "t": "Where Does Water Go in Your Body? 4 Stops Explained",
+     "d": "Follow a sip of water through the body in four stops.",
+     "k": "Body facts",
+     "app": 6819135509,
+     "lay": "list",
+     "x": "",
+     "date": "2027-01-15",
+     "sz": 146461
     }
    ]
   },
@@ -1133,7 +1750,8 @@
      "app": 6806471522,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 128007
     },
     {
      "id": "less-phone-2027",
@@ -1150,7 +1768,8 @@
      "app": 6795610975,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 133608
     },
     {
      "id": "read-bible-daily-2027",
@@ -1167,7 +1786,8 @@
      "app": 6794772046,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 132479
     },
     {
      "id": "understand-the-bible-2027",
@@ -1184,7 +1804,8 @@
      "app": 6820304462,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 125811
     },
     {
      "id": "subscription-audit-january",
@@ -1201,7 +1822,8 @@
      "app": 6787559121,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 146545
     },
     {
      "id": "quit-vaping-plan-2027",
@@ -1219,7 +1841,8 @@
      "app": 6787461078,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 133560
     },
     {
      "id": "strength-habit-2027",
@@ -1237,7 +1860,8 @@
      "app": 6800233450,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 135608
     },
     {
      "id": "argue-better-2027",
@@ -1254,7 +1878,8 @@
      "app": 6794421070,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 130220
     },
     {
      "id": "start-the-thing-2027",
@@ -1271,7 +1896,8 @@
      "app": 6794488304,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 124936
     },
     {
      "id": "sleep-schedule-2027",
@@ -1288,7 +1914,8 @@
      "app": 6796299594,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 136880
     },
     {
      "id": "letter-to-open-dec-31-2027",
@@ -1305,7 +1932,8 @@
      "app": 6792827344,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 147038
     },
     {
      "id": "kids-daily-learning-2027",
@@ -1322,7 +1950,8 @@
      "app": 6788619891,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 137841
     },
     {
      "id": "screen-time-budget-2027",
@@ -1339,7 +1968,8 @@
      "app": 6792393696,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 127516
     },
     {
      "id": "parent-medications-2027",
@@ -1356,7 +1986,8 @@
      "app": 6796910918,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 151631
     },
     {
      "id": "family-emergency-plan-2027",
@@ -1373,7 +2004,278 @@
      "app": 6792019825,
      "lay": "list",
      "x": "",
-     "rss": false
+     "rss": false,
+     "sz": 143762
+    },
+    {
+     "id": "daily-verse-habit-2027",
+     "h": "A daily verse habit for 2027: start with real life",
+     "li": [
+      "Start with what is happening today",
+      "Find one verse that speaks to it",
+      "Write one sentence: what will I do?",
+      "Come back to it before bed"
+     ],
+     "t": "A Daily Bible Verse Habit for 2027: Start With Real Life",
+     "d": "A simple daily verse habit for the New Year that starts with your actual day.",
+     "k": "2027 habit",
+     "app": 6820775927,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-06",
+     "sz": 129030
+    },
+    {
+     "id": "fruit-of-the-spirit-2027",
+     "h": "Grow the fruit of the Spirit in 2027: one fruit a week",
+     "li": [
+      "Read Galatians 5:22-23",
+      "Pick one fruit, starting with love",
+      "Choose one small step for the week",
+      "Review on Sunday, then move to the next"
+     ],
+     "t": "Fruit of the Spirit in 2027: One Fruit a Week",
+     "d": "A nine-week plan for the New Year: one fruit of the Spirit, one small step, each week.",
+     "k": "2027 habit",
+     "app": 6820778195,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-08",
+     "sz": 130880
+    },
+    {
+     "id": "bible-trivia-habit-2027",
+     "h": "Know your Bible better in 2027: five questions a day",
+     "li": [
+      "Five trivia questions after dinner",
+      "Take turns asking",
+      "Look up every miss together",
+      "Keep a family score for the month"
+     ],
+     "t": "Know Your Bible Better in 2027: 5 Trivia Questions a Day",
+     "d": "A family Bible habit for 2027 that feels like a game.",
+     "k": "2027 for families",
+     "app": 6821770165,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-10",
+     "sz": 129499
+    },
+    {
+     "id": "brain-puzzle-habit-2027",
+     "h": "A five-minute brain puzzle habit for 2027",
+     "li": [
+      "Same time every day, with your coffee",
+      "Five short puzzles: memory, logic, attention",
+      "Stop at five, even when it is fun",
+      "Track your streak, not your score"
+     ],
+     "t": "A 5-Minute Daily Brain Puzzle Habit for 2027",
+     "d": "A small daily puzzle habit for adults that fits beside a morning coffee.",
+     "k": "2027 habit",
+     "app": 6808798253,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-12",
+     "sz": 134472
+    },
+    {
+     "id": "make-ten-practice-2027",
+     "h": "Make-ten math practice for kids in 2027",
+     "li": [
+      "Five minutes a day beats an hour a week",
+      "Start with the pairs that make ten",
+      "Say the pair out loud: seven and three",
+      "Then carry the rest: 8 + 5 is 10 and 3"
+     ],
+     "t": "Make-Ten Math Practice for Kids: A 5-Minute Daily Habit for 2027",
+     "d": "A five-minute daily math habit for kids built on making ten.",
+     "k": "2027 for kids",
+     "app": 6817125699,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-14",
+     "sz": 131440
+    },
+    {
+     "id": "history-habit-2027",
+     "h": "A history habit for curious kids in 2027: one mystery a week",
+     "li": [
+      "Pick one event",
+      "Put what happened in order",
+      "Ask who wrote the source, and why",
+      "Compare two sources before deciding"
+     ],
+     "t": "A Weekly History Habit for Curious Kids in 2027",
+     "d": "One history mystery a week: order the events, question the sources.",
+     "k": "2027 for kids",
+     "app": 6818795908,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-16",
+     "sz": 135687
+    },
+    {
+     "id": "watch-more-sunsets-2027",
+     "h": "Watch more sunsets in 2027: a once-a-week plan",
+     "li": [
+      "Pick one evening a week",
+      "Check the sunset time that morning",
+      "Arrive 30 minutes early for golden hour",
+      "Stay 20 minutes after for the colour"
+     ],
+     "t": "Watch More Sunsets in 2027: A Once-a-Week Plan",
+     "d": "A gentle New Year's resolution: one planned sunset every week.",
+     "k": "2027 habit",
+     "app": 6806044403,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-18",
+     "sz": 133120
+    },
+    {
+     "id": "check-every-paycheck-2027",
+     "h": "Check every paycheck in 2027: a five-minute habit",
+     "li": [
+      "Write down each shift as you work it",
+      "Add up your hours before payday",
+      "Compare them with your pay statement",
+      "Ask about any gap the same week"
+     ],
+     "t": "Check Every Paycheck in 2027: A 5-Minute Habit for Hourly Workers",
+     "d": "A five-minute payday habit for hourly and shift workers.",
+     "k": "2027 money",
+     "app": 6798048163,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-20",
+     "sz": 131844
+    },
+    {
+     "id": "same-day-estimates-2027",
+     "h": "Quote faster in 2027: the same-day estimate habit",
+     "li": [
+      "Take notes and photos on site",
+      "List labour, materials and extras separately",
+      "Send the estimate the same day",
+      "Follow up once after three days"
+     ],
+     "t": "Quote Faster in 2027: A Same-Day Estimate Habit for Contractors",
+     "d": "A New Year habit for contractors and service pros: send every estimate the day you see the job.",
+     "k": "2027 for business",
+     "app": 6796729890,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-22",
+     "sz": 130233
+    },
+    {
+     "id": "safer-home-2027",
+     "h": "Make home safer in 2027: one room a month",
+     "li": [
+      "January: entry and stairs",
+      "February: bathroom",
+      "March: kitchen",
+      "Walk each room, list the fixes, do the cheapest first"
+     ],
+     "t": "Make Your Home Safer in 2027: One Room a Month",
+     "d": "A room-a-month home safety plan for your own home or an aging parent's.",
+     "k": "2027 for home",
+     "app": 6820106548,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-24",
+     "sz": 125858
+    },
+    {
+     "id": "how-your-body-works-2027",
+     "h": "Learn how your body works in 2027: one question a week",
+     "li": [
+      "Pick one food or nutrient",
+      "Follow where it goes after you swallow",
+      "Look for what the evidence actually says",
+      "Write down one thing that surprised you"
+     ],
+     "t": "Learn How Your Body Works in 2027: One Question a Week",
+     "d": "A curiosity habit for the New Year: one question about your body each week.",
+     "k": "2027 habit",
+     "app": 6819135509,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-26",
+     "sz": 144394
+    },
+    {
+     "id": "perimenopause-tracking-2027",
+     "h": "Perimenopause in 2027: track symptoms for your next appointment",
+     "li": [
+      "Log symptoms for two minutes a week",
+      "Note what changed and when",
+      "Write your top three questions",
+      "Bring a one-page summary to the visit"
+     ],
+     "t": "Track Perimenopause Symptoms in 2027: Prep for Your Next Appointment",
+     "d": "A two-minute weekly symptom log that makes your next appointment easier.",
+     "k": "2027 habit",
+     "app": 6814637835,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-28",
+     "sz": 137058
+    },
+    {
+     "id": "second-date-plan-2027",
+     "h": "Dating in 2027: plan the second date within 48 hours",
+     "li": [
+      "Pick three ideas tied to something they mentioned",
+      "Offer one clear day and time",
+      "Send one simple invitation",
+      "Keep it under two hours"
+     ],
+     "t": "Dating in 2027: Plan the Second Date Within 48 Hours",
+     "d": "A dating resolution for 2027: when the first date goes well, plan the second quickly.",
+     "k": "2027 for dating",
+     "app": 6806461390,
+     "lay": "list",
+     "x": "",
+     "date": "2026-12-30",
+     "sz": 131006
+    },
+    {
+     "id": "focus-baseline-2027",
+     "h": "Train your focus in 2027: start with a baseline",
+     "li": [
+      "Take a five-minute attention test",
+      "Write down your starting score",
+      "Practise once a week",
+      "Retest on the first of each month"
+     ],
+     "t": "Train Your Focus in 2027: Start With a Baseline",
+     "d": "A focus resolution that starts by measuring where you are now.",
+     "k": "2027 habit",
+     "app": 6795311726,
+     "lay": "list",
+     "x": "",
+     "date": "2027-01-01",
+     "sz": 129225
+    },
+    {
+     "id": "swap-scroll-for-puzzle-2027",
+     "h": "A phone habit for 2027: swap one scroll for one puzzle",
+     "li": [
+      "Pick the moment you usually scroll",
+      "Open a puzzle instead",
+      "Trace one path, then put the phone down",
+      "Check in with yourself after a week"
+     ],
+     "t": "A Phone Habit for 2027: Swap One Scroll for One Puzzle",
+     "d": "A small swap for the New Year: one short puzzle in place of one scroll.",
+     "k": "2027 habit",
+     "app": 6829816144,
+     "lay": "list",
+     "x": "",
+     "date": "2027-01-03",
+     "sz": 131409
     }
    ]
   }

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Runs on GitHub Actions after tools/daily.py (stdlib only).
+"""Runs on GitHub Actions after tools/daily.py (stdlib only). The public home of these guides is the
+"canonical" address in pins.json (a Cloudflare Pages copy built with PIN_OUT etc.); this build keeps a mirror here.
 Builds from pin-ideas/pins.json:
   /pin-ideas/<board>/index.html   one guide page per board (all ideas)
   /pin-ideas/feeds/<board>.xml    RSS feed holding only the ideas whose date has arrived
@@ -14,6 +15,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 D = json.load(open(os.path.join(HERE, "pins.json"), encoding="utf-8"))
 BASE, PT, APPS = D["base"], D["pt"], D["apps"]
+E = os.environ.get
+PREFIX = E("PIN_PREFIX", "/pin-ideas")   # where the guides live on this host
+OUT = E("PIN_OUT", HERE)                  # folder the guides and feeds are written to
+IMG = E("PIN_IMG", "/pin-ideas/img")      # pin images (path on this host, or an absolute URL)
+ICON = E("PIN_ICON", "/icons")            # app icons
+HOME = E("PIN_HOME", "")                  # main site, for links back
+HEAD = E("PIN_HEAD", "")                  # extra tags for the index page head
+CANON = D.get("canonical") or (BASE + PREFIX)   # public home of the guides (used for canonical URLs and feed links)
+IMGABS = IMG if IMG.startswith("http") else BASE + IMG
 today = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).date()
 h = lambda s: html.escape(str(s), quote=True)
 
@@ -23,6 +33,9 @@ def store(app, ct):
 
 
 def pin_date(b, i):
+    p = b["pins"][i]
+    if p.get("date"):
+        return dt.date.fromisoformat(p["date"])
     return dt.date.fromisoformat(b["start"]) + dt.timedelta(days=i * b["every"])
 
 
@@ -62,13 +75,13 @@ def idea_html(b, p):
     st = store(p["app"], b["ct"])
     return (f"<section class='idea' id='{h(p['id'])}' style='--a:{a['color']}'><div class='txt'><div class='kick'>{h(p['k'])}</div><h2>{h(p['h'])}</h2>"
             f"<p>{h(p['d'])}</p>{body}</div>"
-            f"<img class='pinimg' loading='lazy' width='1000' height='1500' src='/pin-ideas/img/{h(p['id'])}.jpg' alt='{h(p['t'])}'>"
-            f"<div class='app'><img loading='lazy' width='60' height='60' src='/icons/{p['app']}.jpg' alt='{h(a['name'])} app icon'>"
+            f"<img class='pinimg' loading='lazy' width='1000' height='1500' src='{IMG}/{h(p['id'])}.jpg' alt='{h(p['t'])}'>"
+            f"<div class='app'><img loading='lazy' width='60' height='60' src='{ICON}/{p['app']}.jpg' alt='{h(a['name'])} app icon'>"
             f"<p><b>{h(a['name'])}</b> is {h(a['line'])}. Made by Honest Little Apps.<br><a class='btn' href='{h(st)}'>Get it free on the App Store</a></p></div></section>")
 
 
 def page(b):
-    url = f"{BASE}/pin-ideas/{b['slug']}/"
+    url = f"{CANON}/{b['slug']}/"
     single = b.get("app")
     color = APPS[str(single)]["color"] if single else "#2b2b2e"
     banner = f"<meta name='apple-itunes-app' content='app-id={single}'>" if single else ""
@@ -79,24 +92,24 @@ def page(b):
         {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["h"], "url": f"{url}#{p['id']}"} for i, p in enumerate(b["pins"])]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in b["faq"]]},
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Ideas", "item": BASE + "/pin-ideas/"},
+            {"@type": "ListItem", "position": 1, "name": "Honest Little Apps", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Ideas", "item": CANON + "/"},
             {"@type": "ListItem", "position": 3, "name": b["board"], "item": url}]}]}
-    og = f"{BASE}/pin-ideas/img/{b['pins'][0]['id']}.jpg"
+    og = f"{IMGABS}/{b['pins'][0]['id']}.jpg"
     faq = "".join(f"<h3>{h(q)}</h3><p>{h(a)}</p>" for q, a in b["faq"])
     return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
             f"<title>{h(b['title'])}</title><meta name='description' content='{h(b['desc'])}'><link rel='canonical' href='{url}'>{banner}"
             f"<meta property='og:type' content='article'><meta property='og:title' content='{h(b['title'])}'><meta property='og:description' content='{h(b['desc'])}'>"
             f"<meta property='og:url' content='{url}'><meta property='og:image' content='{og}'><meta property='og:site_name' content='Honest Little Apps'><meta name='twitter:card' content='summary_large_image'>"
-            f"<link rel='icon' href='/favicon.png'><link rel='apple-touch-icon' href='/apple-touch-icon.png'>"
-            f"<link rel='alternate' type='application/rss+xml' title='{h(b['board'])}' href='/pin-ideas/feeds/{b['slug']}.xml'>"
+            f"<link rel='icon' href='{HOME}/favicon.png'><link rel='apple-touch-icon' href='{HOME}/apple-touch-icon.png'>"
+            f"<link rel='alternate' type='application/rss+xml' title='{h(b['board'])}' href='{PREFIX}/feeds/{b['slug']}.xml'>"
             f"<style>{CSS}</style><script type='application/ld+json'>{json.dumps(ld, ensure_ascii=False)}</script></head>"
-            f"<body style='--a:{color}'><div class='w'><header class='top'><a href='/'>Honest Little Apps</a> › <a href='/pin-ideas/'>Ideas</a></header>"
+            f"<body style='--a:{color}'><div class='w'><header class='top'><a href='{HOME}/'>Honest Little Apps</a> › <a href='{PREFIX}/'>Ideas</a></header>"
             f"<h1>{h(b['title'])}</h1><p class='lead'>{h(b['intro'])}</p><nav class='toc'><b>On this page</b><ol>{toc}</ol></nav>"
             + "".join(idea_html(b, p) for p in b["pins"]) +
             f"<div class='faq'><h2>Common questions</h2>{faq}</div>"
-            f"<footer><p>Made by <a href='/'>Honest Little Apps</a>, a small iPhone app studio. These guides are general information, not medical, legal or financial advice.</p>"
-            f"<p><a href='/pin-ideas/'>More idea lists</a> · <a href='/calendars/'>Free calendars</a></p></footer></div><script>{JS}</script></body></html>")
+            f"<footer><p>Made by <a href='{HOME}/'>Honest Little Apps</a>, a small iPhone app studio. These guides are general information, not medical, legal or financial advice.</p>"
+            f"<p><a href='{PREFIX}/'>More idea lists</a> · <a href='{HOME}/calendars/'>Free calendars</a></p></footer></div><script>{JS}</script></body></html>")
 
 
 def feed(b):
@@ -106,12 +119,9 @@ def feed(b):
         if d > today or p.get("rss") is False:  # rss:false = already pinned another way
             continue
         a = APPS[str(p["app"])]
-        link = f"{BASE}/pin-ideas/{b['slug']}/?pin={p['id']}#{p['id']}"
-        img = f"{BASE}/pin-ideas/img/{p['id']}.jpg"
-        try:
-            size = os.path.getsize(os.path.join(HERE, "img", p["id"] + ".jpg"))
-        except OSError:
-            continue
+        link = f"{CANON}/{b['slug']}/?pin={p['id']}#{p['id']}"
+        img = f"{IMGABS}/{p['id']}.jpg"
+        size = p.get("sz", 0)
         desc = f"{p['d']} From Honest Little Apps, makers of {a['name']} for iPhone: {a['line']}."
         pub = email.utils.format_datetime(dt.datetime(d.year, d.month, d.day, 9, 0, tzinfo=dt.timezone.utc))
         out.append((d, f"<item><title>{h(p['t'])}</title><link>{h(link)}</link><guid isPermaLink=\"false\">hla-idea-{h(p['id'])}</guid><pubDate>{pub}</pubDate>"
@@ -120,39 +130,42 @@ def feed(b):
     out.sort(key=lambda t: t[0], reverse=True)
     last = email.utils.format_datetime(dt.datetime(today.year, today.month, today.day, 9, 0, tzinfo=dt.timezone.utc))
     xml = (f"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel>"
-           f"<title>Honest Little Apps: {h(b['board'])}</title><link>{BASE}/pin-ideas/{b['slug']}/</link>"
+           f"<title>Honest Little Apps: {h(b['board'])}</title><link>{CANON}/{b['slug']}/</link>"
            f"<description>{h(b['desc'])}</description><language>en-us</language><lastBuildDate>{last}</lastBuildDate>"
            + "".join(x for _, x in out) + "</channel></rss>\n")
     return xml, [d for d, _ in out]
 
 
 def main():
-    os.makedirs(os.path.join(HERE, "feeds"), exist_ok=True)
-    urls, fresh = [f"{BASE}/pin-ideas/"], []
+    os.makedirs(os.path.join(OUT, "feeds"), exist_ok=True)
+    urls, fresh = [f"{CANON}/"], []
     for b in D["boards"]:
-        os.makedirs(os.path.join(HERE, b["slug"]), exist_ok=True)
-        open(os.path.join(HERE, b["slug"], "index.html"), "w", encoding="utf-8").write(page(b))
+        os.makedirs(os.path.join(OUT, b["slug"]), exist_ok=True)
+        open(os.path.join(OUT, b["slug"], "index.html"), "w", encoding="utf-8").write(page(b))
         xml, dates = feed(b)
-        open(os.path.join(HERE, "feeds", b["slug"] + ".xml"), "w", encoding="utf-8").write(xml)
-        u = f"{BASE}/pin-ideas/{b['slug']}/"
+        open(os.path.join(OUT, "feeds", b["slug"] + ".xml"), "w", encoding="utf-8").write(xml)
+        u = f"{CANON}/{b['slug']}/"
         urls.append(u)
         if today in dates:
             fresh.append(u)
         print(b["slug"], "items in feed:", len(dates), "of", len(b["pins"]))
-    cards = "".join(f"<a class='card' href='/pin-ideas/{b['slug']}/'><b>{h(b['title'])}</b><span>{h(b['desc'])}</span></a>" for b in D["boards"])
+    cards = "".join(f"<a class='card' href='{PREFIX}/{b['slug']}/'><b>{h(b['title'])}</b><span>{h(b['desc'])}</span></a>" for b in D["boards"])
     t, dsc = "Idea Lists and Checklists You Can Save", "Short idea lists, checklists and message templates from Honest Little Apps: bedtime routines, letters to your future self, family emergency plans, client booking messages and New Year habits."
-    open(os.path.join(HERE, "index.html"), "w", encoding="utf-8").write(
+    open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
         f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{h(t)} | Honest Little Apps</title>"
-        f"<meta name='description' content='{h(dsc)}'><link rel='canonical' href='{BASE}/pin-ideas/'><link rel='icon' href='/favicon.png'><style>{CSS}</style></head>"
-        f"<body><div class='w'><header class='top'><a href='/'>Honest Little Apps</a></header><h1>{h(t)}</h1><p class='lead'>{h(dsc)}</p><div class='grid'>{cards}</div>"
-        f"<footer><p>Made by <a href='/'>Honest Little Apps</a>, a small iPhone app studio.</p></footer></div></body></html>")
+        f"<meta name='description' content='{h(dsc)}'><link rel='canonical' href='{CANON}/'>{HEAD}<link rel='icon' href='{HOME}/favicon.png'><style>{CSS}</style></head>"
+        f"<body><div class='w'><header class='top'><a href='{HOME}/'>Honest Little Apps</a></header><h1>{h(t)}</h1><p class='lead'>{h(dsc)}</p><div class='grid'>{cards}</div>"
+        f"<footer><p>Made by <a href='{HOME}/'>Honest Little Apps</a>, a small iPhone app studio.</p></footer></div></body></html>")
     sm = "".join(f"<url><loc>{u}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls)
-    open(os.path.join(ROOT, "sitemap-pins.xml"), "w").write(
-        f"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">{sm}</urlset>\n")
-    # hand today's refreshed guide pages to the workflow's IndexNow step
-    lst = os.path.join(ROOT, "today", "urls.txt")
-    if fresh and os.path.exists(lst):
-        open(lst, "a").write("\n" + "\n".join(fresh) + "\n")
+    smx = f"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">{sm}</urlset>\n"
+    if E("PIN_OUT"):   # standalone copy of the guides (their public home)
+        open(os.path.join(OUT, "sitemap.xml"), "w").write(smx)
+        open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {CANON}/sitemap.xml\n")
+    elif CANON.startswith(BASE):   # guides are canonical on this site: list them and ping IndexNow
+        open(os.path.join(ROOT, "sitemap-pins.xml"), "w").write(smx)
+        lst = os.path.join(ROOT, "today", "urls.txt")
+        if fresh and os.path.exists(lst):
+            open(lst, "a").write("\n" + "\n".join(fresh) + "\n")
 
 
 if __name__ == "__main__":

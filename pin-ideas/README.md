@@ -1,0 +1,25 @@
+# Idea lists and the Pinterest feed engine
+
+Public home: https://honest-little-idea-lists.pages.dev (Cloudflare Pages project `honest-little-idea-lists`, direct upload).
+
+- `pins.json` holds every idea (one app per idea), grouped by Pinterest board.
+- `img/<id>.jpg` is the 1000x1500 pin image for each idea.
+- The Cloudflare site serves `/feeds/<board>.xml`. Each feed is built on request from `pins.json` in this repository and only
+  includes ideas whose `date` has arrived (Eastern time). Pinterest reads the six feeds once a day and publishes new items as Pins.
+- Ideas marked `"rss": false` were scheduled on Pinterest by CSV on 2026-11-14 and never appear in the feeds.
+
+## Schedule a new Pin
+1. Add a row to the right board in `pins.json` with a unique `id`, the `app` id and a future `date` (YYYY-MM-DD).
+2. Upload `img/<id>.jpg`.
+That is all: the feed picks the row up on its date. No build or deploy is needed for the Pin itself.
+
+## Refresh the guide pages (optional, so new ideas also show on the site)
+```
+RAW=https://raw.githubusercontent.com/honestlittleapps/honestlittleapps.github.io/main
+PIN_OUT=site PIN_PREFIX="" PIN_IMG=$RAW/pin-ideas/img PIN_ICON=$RAW/icons PIN_HOME=https://honestlittleapps.github.io \
+PIN_HEAD='<meta name="p:domain_verify" content="491c35f79987dd25c63547081359b023"/>' python3 pin-ideas/build.py
+cp pin-ideas/pins.json site/data/pins.json; cp pin-ideas/cloudflare-worker.js site/_worker.js
+```
+Keep the Google and IndexNow verification files from the live site in `site/`, zip it and upload it as a new deployment of the Pages project.
+
+Rules: one app per idea, facts only, no health or outcome promises, developer named in every description.
