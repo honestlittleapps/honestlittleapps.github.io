@@ -26,6 +26,30 @@ SHOW = {str(p["app"]): p for b in D["boards"] for p in b["pins"] if p.get("kind"
 CAT = {"Health & Fitness": "Health and habits", "Medical": "Health and habits", "Lifestyle": "Life and faith", "Reference": "Life and faith", "Games": "Games and puzzles",
        "Education": "Learning", "Productivity": "Focus and home", "Business": "Work and money", "Finance": "Work and money", "Weather": "Focus and home"}
 
+FB = "https://flipboard.com/@honestlittleapp/"
+GROUPS = [
+    ("sleep-and-health-habits", "Sleep and Healthy Habit Apps for iPhone", "Sleep and health habits",
+     "Apps from Honest Little Apps for winding down at night, drinking enough water, keeping strength, quitting vaping, tracking menopause symptoms and remembering medication.",
+     FB + "better-sleep-healthy-habit-apps-vc4vif2cy", ["Sleepward", "Dropkin", "CraveBreaker", "Sturdy", "My Midlife Story", "DoseBeacon", "Body Unpacked"]),
+    ("bible-study", "Bible Study Apps for iPhone", "Bible study",
+     "Apps from Honest Little Apps for daily Bible reading, chapter-by-chapter study, Scripture for everyday situations, the fruit of the Spirit and Bible trivia.",
+     FB + "bible-study-christian-living-apps-ag4jimcay", ["FORGED", "Wayfold", "Lampstep", "Ninefruit", "Scrollway"]),
+    ("puzzles-and-brain-games", "Calm Puzzle and Brain Games for iPhone", "Puzzles and brain games",
+     "Number puzzles, brain training, arcade runners and thoughtful games from Honest Little Apps that fit into a few minutes.",
+     FB + "calm-puzzles-brain-games-for-iphone-tsi424qky", ["Sumbriska", "Sumthread", "Cognilo", "SkillArena", "Fluxo", "RushOrb", "Cash Empire", "Puffgrove", "PastRush"]),
+    ("focus-and-screen-time", "Focus, Screen Time and ADHD Tools for iPhone", "Focus and screen time",
+     "Apps from Honest Little Apps for blocking distracting apps, starting hard tasks and measuring your focus.",
+     FB + "focus-screen-time-adhd-tools-afu4jbigy", ["FocusPass", "Time Debt", "Now", "Attention Age"]),
+    ("family-and-home", "Family, Home and Everyday Life Apps for iPhone", "Family and home",
+     "Apps from Honest Little Apps for family emergency plans, journaling, relationships, kids' learning, looking after a home and planning an evening outdoors.",
+     FB + "family-home-everyday-life-apps-rrt72gbky", ["Family Ready", "Dear You", "UnFight", "SecondYes", "RoomMend", "Brainy Bucks", "Number Beasts", "Asterfold"]),
+    ("freelance-and-money", "Freelance, Pay and Money Tools for iPhone", "Freelance and money",
+     "Apps from Honest Little Apps for client bookings, estimates and invoices, checking shift pay and keeping track of subscriptions.",
+     FB + "freelance-pay-money-tools-ungnpm1vy", ["BookingSolved", "ScopeBid", "EarnCheck", "MoneyShield"]),
+]
+BYSHORT = {a["short"]: k for k, a in APPS.items()}
+GROUP_OF = {BYSHORT[s]: g for g in GROUPS for s in g[5]}
+
 
 def cap(s):
     return s[0].upper() + s[1:]
@@ -137,6 +161,40 @@ def extras(k):
                 rows.append(f"<li><a href='/{b['slug']}/#{h(p['id'])}'>{h(p['t'])}</a>" + (f" · <a href='/printables/{h(p['id'])}.pdf'>printable PDF</a>" if pdf else "") + "</li>")
     return rows
 
+def related(k):
+    g = GROUP_OF[k]
+    cards = "".join(f"<a class='app' href='/apps/{slug(APPS[BYSHORT[x]])}/'><img loading='lazy' width='58' height='58' src='{RAW}/icons/{BYSHORT[x]}.jpg' alt=''><div><b>{h(APPS[BYSHORT[x]]['name'])}</b>"
+                    f"<span>{h(cap(APPS[BYSHORT[x]]['line']))}</span></div></a>" for x in g[5] if BYSHORT[x] != k)
+    return f"<h2>More {h(g[2].lower())} apps</h2><div class='grid'>{cards}</div><p style='margin-top:14px'><a href='/apps/{g[0]}/'>All {h(g[2].lower())} apps</a></p>"
+
+
+def hub_page(g):
+    gs, title, short, intro, fb, shorts = g
+    url = f"{CANON}/apps/{gs}/"
+    items = []
+    for x in shorts:
+        k = BYSHORT[x]; a = APPS[k]; s_ = slug(a); free = a.get("free", True)
+        items.append(f"<section class='box' style='--a:{a['color']};padding:18px 20px 16px'><a href='/apps/{s_}/'><img class='card' style='margin:0 0 12px' loading='lazy' width='1200' height='630' src='{RAW}/pin-ideas/og/{s_}.jpg' alt='{h(a['name'])} on iPhone: {h(SHOW[k]['h'])}'></a>"
+                     f"<h2 style='margin:6px 0 6px'><a href='/apps/{s_}/' style='text-decoration:none'>{h(a['name'])}</a></h2><p>{h(cap(a['line']))}.</p>"
+                     f"<p><a class='btn' href='{h(store(k, 'app-hub'))}'>{'Get it free on the App Store' if free else 'Get it on the App Store'}</a> &nbsp; <a href='/apps/{s_}/'>Screenshots and details</a></p></section>")
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": title, "description": intro, "url": url, "publisher": {"@type": "Organization", "name": "Honest Little Apps", "url": HOME + "/"}},
+        {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": APPS[BYSHORT[x]]["name"], "url": f"{CANON}/apps/{slug(APPS[BYSHORT[x]])}/"} for i, x in enumerate(shorts)]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Honest Little Apps", "item": HOME + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Apps", "item": CANON + "/apps/"},
+            {"@type": "ListItem", "position": 3, "name": short, "item": url}]}]}
+    og = f"{RAW}/pin-ideas/og/{slug(APPS[BYSHORT[shorts[0]]])}.jpg"
+    return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{h(title)} | Honest Little Apps</title>"
+            f"<meta name='description' content='{h(intro)}'><link rel='canonical' href='{url}'><meta property='og:type' content='website'><meta property='og:title' content='{h(title)}'>"
+            f"<meta property='og:description' content='{h(intro)}'><meta property='og:url' content='{url}'><meta property='og:image' content='{og}'><meta property='og:site_name' content='Honest Little Apps'>"
+            f"<meta name='twitter:card' content='summary_large_image'><link rel='icon' href='{HOME}/favicon.png'><style>{CSS}</style><script type='application/ld+json'>{json.dumps(ld, ensure_ascii=False)}</script></head>"
+            f"<body><div class='w'><header class='top'><a href='{HOME}/'>Honest Little Apps</a> › <a href='/apps/'>Apps</a></header><h1>{h(title)}</h1>"
+            f"<p class='lead' style='margin-top:10px'>{h(intro)} {len(shorts)} apps, each shown with real screenshots.</p>{''.join(items)}"
+            f"<p>Follow this collection on <a href='{fb}'>Flipboard</a>.</p>"
+            f"<footer><p>Made by <a href='{HOME}/'>Honest Little Apps</a>, a small iPhone app studio. Screenshots are from each app's App Store page.</p>"
+            f"<p><a href='/apps/'>All apps</a> · <a href='/'>Idea lists</a> · <a href='/printables/'>Free printables</a></p></footer></div><script>{JS}</script></body></html>")
+
 
 def app_page(k, a):
     x = LK[k]; s = slug(a); free = a.get("free", True); url = f"{CANON}/apps/{s}/"
@@ -176,6 +234,7 @@ def app_page(k, a):
             f"<h2>Screenshots</h2><div class='shots'>" + "".join(f"<img loading='lazy' height='440' src='{h(u)}' alt='{h(a['name'])} iPhone screenshot {i + 1}'>" for i, u in enumerate(shots)) + "</div>"
             f"<h2>About {h(a['short'])}</h2><div class='box'>{about(k)}</div><p>{btn}</p>"
             + (f"<h2>Free extras that go with {h(a['short'])}</h2><ul>{''.join(ex[:10])}</ul>" if ex else "")
+            + related(k)
             + "<h2>Common questions</h2>" + "".join(f"<h3>{h(q)}</h3><p>{h(t)}</p>" for q, t in faq)
             + f"<footer><p>Made by <a href='{HOME}/'>Honest Little Apps</a>, a small iPhone app studio. Screenshots are from the app's App Store page.</p>"
               f"<p><a href='/apps/'>All apps</a> · <a href='/'>Idea lists</a> · <a href='/printables/'>Free printables</a> · <a href='{HOME}/calendars/'>Free calendars</a></p></footer></div><script>{JS}</script></body></html>")
@@ -189,14 +248,19 @@ def site(out):
         os.makedirs(f"{out}/apps/{s}", exist_ok=True)
         open(f"{out}/apps/{s}/index.html", "w", encoding="utf-8").write(app_page(k, a))
         urls.append(f"{CANON}/apps/{s}/")
-        groups.setdefault(CAT.get(LK[k].get("primaryGenreName"), "More"), []).append((k, a, s))
+        groups.setdefault(GROUP_OF[k][0], []).append((k, a, s))
     t = f"{len(APPS)} Small, Useful iPhone Apps"
     dsc = "Every iPhone app from Honest Little Apps on one page: bedtime and focus tools, Bible study, calm number puzzles, learning games, and planners for work and home. Real screenshots, plain descriptions."
-    secs = "".join(f"<h2>{h(g)}</h2><div class='grid'>" + "".join(
+    for g in GROUPS:
+        os.makedirs(f"{out}/apps/{g[0]}", exist_ok=True)
+        open(f"{out}/apps/{g[0]}/index.html", "w", encoding="utf-8").write(hub_page(g))
+        urls.append(f"{CANON}/apps/{g[0]}/")
+    name = {g[0]: g for g in GROUPS}
+    secs = "".join(f"<h2><a href='/apps/{g}/' style='text-decoration:none'>{h(name[g][2])}</a></h2><div class='grid'>" + "".join(
         f"<a class='app' href='/apps/{s}/'><img loading='lazy' width='58' height='58' src='{RAW}/icons/{k}.jpg' alt=''><div><b>{h(a['name'])}</b><span>{h(cap(a['line']))}</span></div></a>" for k, a, s in v) + "</div>"
-        for g, v in sorted(groups.items()))
+        for g, v in sorted(groups.items(), key=lambda t: [x[0] for x in GROUPS].index(t[0])))
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": t, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": APPS[k]["name"], "url": u}
-                                                                                               for i, (k, u) in enumerate(zip(APPS.keys(), urls[1:]))]}
+                                                                                               for i, (k, u) in enumerate(zip(APPS.keys(), urls[1:len(APPS) + 1]))]}
     open(f"{out}/apps/index.html", "w", encoding="utf-8").write(
         f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{h(t)} | Honest Little Apps</title>"
         f"<meta name='description' content='{h(dsc)}'><link rel='canonical' href='{CANON}/apps/'><meta property='og:title' content='{h(t)}'><meta property='og:description' content='{h(dsc)}'>"
@@ -216,7 +280,16 @@ def site(out):
     if "/apps/" not in ix:
         ix = ix.replace("<footer>", "<p style='margin-top:12px'><a class='pdfbtn' style='--a:#2b2b2e' href='/apps/'>See all " + str(len(APPS)) + " apps</a></p><footer>", 1)
         open(f"{out}/index.html", "w", encoding="utf-8").write(ix)
-    print("app pages:", len(urls) - 1, "sitemap urls:", open(f"{out}/sitemap.xml").read().count("<loc>"))
+    import glob
+    for f in glob.glob(f"{out}/*/index.html"):      # guide pages: app names link to their app pages
+        if "/apps/" in f or "/printables/" in f:
+            continue
+        t = open(f, encoding="utf-8").read(); n0 = t
+        for a in APPS.values():
+            t = t.replace(f"<p><b>{h(a['name'])}</b> is ", f"<p><b><a href='/apps/{slug(a)}/'>{h(a['name'])}</a></b> is ")
+        if t != n0:
+            open(f, "w", encoding="utf-8").write(t)
+    print("app pages:", len(APPS), "hubs:", len(GROUPS), "sitemap urls:", open(f"{out}/sitemap.xml").read().count("<loc>"))
 
 
 if __name__ == "__main__":
