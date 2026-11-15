@@ -36,3 +36,18 @@ iTunes lookup API) and the guide page shows it under "Meet <app>". There is one 
 Apps with `"free": false` in `apps` cost money on the App Store (six were $2.99 on 2026-11-14 and are planned to go free on Dec 24).
 Pages, printables and pin images say "On the App Store" for those and "Free on the App Store" for the rest; flip the flag when a price changes
 and re-render that app's images and printables.
+
+## App pages and share cards
+
+`make_apps.py` adds one landing page per app (`/apps/<slug>/`, 37 pages plus `/apps/`) to the Cloudflare copy of the site.
+Each page uses the app's App Store description and screenshots (`app-store.json`, refreshed from the iTunes Lookup API) and a
+1200x630 share card in `og/<slug>.jpg` built from the app's real screenshots (`python3 make_apps.py cards`, needs `render_pins.py`
+saved as `render.py` beside it, Playwright and Chrome).
+
+Build order for the Cloudflare upload: run `build.py` with `PIN_OUT=<folder>`, then `python3 make_apps.py site <folder>`, then zip the folder.
+Skipping the second step removes the app pages from the site.
+
+Price wording follows `"free": false` in `pins.json` (six paid apps); paid pages say "Get it on the App Store" and carry no price.
+
+The same share cards are posted on Flipboard (flipboard.com/@HonestLittleApp, six magazines, one post per app, App Store links tagged `ct=flipboard`).
+Flipboard refuses links to `*.pages.dev`, so posts there use an uploaded card plus the App Store link.
