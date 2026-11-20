@@ -1,0 +1,66 @@
+# Honest Little Apps
+
+Browse 37 independent iPhone apps by what you want to do. Each link opens the official App Store listing, where you can check device compatibility, local availability and optional purchases.
+
+[Free calendars](https://honestlittleapps.github.io/calendars/) · [Quick guides](https://honestlittleapps.github.io/stories/) · [Press and partner kits](https://honestlittleapps.github.io/partners/)
+
+## Bible study & prayer
+
+- **[FORGED: Daily Bible for Men](https://apps.apple.com/app/id6794772046?pt=129123876&ct=hla-repo-faith&mt=8)** — Read a daily Bible passage and take on one practical challenge.
+- **[Lampstep: Bible for Real Life](https://apps.apple.com/app/id6820775927?pt=129123876&ct=hla-repo-faith&mt=8)** — Pick a real-life topic and find a Bible reading and reflection for it.
+- **[Wayfold: Understand the Bible](https://apps.apple.com/app/id6820304462?pt=129123876&ct=hla-repo-faith&mt=8)** — Study a chapter with Bible maps, questions tied to verses and printable group guides.
+- **[Ninefruit: Fruit of the Spirit](https://apps.apple.com/app/id6820778195?pt=129123876&ct=hla-repo-faith&mt=8)** — Reflect on the fruits of the Spirit and choose one small way to practise them.
+- **[Scrollway: Bible Study Game](https://apps.apple.com/app/id6821770165?pt=129123876&ct=hla-repo-faith&mt=8)** — Review Bible people and timelines through quick quiz rounds.
+
+## Focus & screen time
+
+- **[FocusPass: App Blocker](https://apps.apple.com/app/id6795610975?pt=129123876&ct=hla-repo-focus&mt=8)** — Block chosen apps and use short, timed passes when you need access.
+- **[Time Debt: Screen Time](https://apps.apple.com/app/id6792393696?pt=129123876&ct=hla-repo-focus&mt=8)** — Set time budgets for distracting apps with separate weekday and weekend limits.
+- **[Now: ADHD Task Starter](https://apps.apple.com/app/id6794488304?pt=129123876&ct=hla-repo-focus&mt=8)** — Pick a next action and give yourself a short timer to get started.
+- **[Attention Age: Focus Test](https://apps.apple.com/app/id6795311726?pt=129123876&ct=hla-repo-focus&mt=8)** — Try short focus exercises and compare your own results.
+- **[SkillArena: Focus Training](https://apps.apple.com/app/id6795713307?pt=129123876&ct=hla-repo-focus&mt=8)** — Fit short memory and logic exercises between other tasks.
+- **[Cognilo: Brain Training Games](https://apps.apple.com/app/id6808798253?pt=129123876&ct=hla-repo-focus&mt=8)** — Play short brain-training games across a mix of puzzle types.
+
+## Health & habits
+
+- **[Dropkin: Water Reminder](https://apps.apple.com/app/id6806471522?pt=129123876&ct=hla-repo-health&mt=8)** — Log a drink and set water reminders that fit your routine.
+- **[Sturdy: Strength on GLP-1](https://apps.apple.com/app/id6800233450?pt=129123876&ct=hla-repo-health&mt=8)** — Plan and log strength sessions during a GLP-1 routine.
+- **[My Midlife Story: Menopause](https://apps.apple.com/app/id6814637835?pt=129123876&ct=hla-repo-health&mt=8)** — Keep a symptom history to bring to appointments.
+- **[DoseBeacon: Pill Reminder](https://apps.apple.com/app/id6796910918?pt=129123876&ct=hla-repo-health&mt=8)** — Set medication reminders and keep a dose log.
+- **[CraveBreaker: Quit Vaping](https://apps.apple.com/app/id6787461078?pt=129123876&ct=hla-repo-health&mt=8)** — Log cravings and keep track of quit-vaping progress.
+- **[Body Unpacked: Health Atlas](https://apps.apple.com/app/id6819135509?pt=129123876&ct=hla-repo-health&mt=8)** — Explore anatomy and nutrients, then check what you remember with quizzes.
+- **[Sleepward: Bedtime Routine](https://apps.apple.com/app/id6796299594?pt=129123876&ct=hla-repo-health&mt=8)** — Build a short wind-down routine to repeat each night.
+
+## Puzzles & arcade
+
+- **[Number Puzzles: Sumbriska](https://apps.apple.com/app/id6829238551?pt=129123876&ct=hla-repo-games&mt=8)** — Connect islands with bridges while matching their sums.
+- **[Sumthread: Number Path Puzzle](https://apps.apple.com/app/id6829816144?pt=129123876&ct=hla-repo-games&mt=8)** — Trace a route through a grid with a number-path puzzle.
+- **[Number Beasts: Bond Lab](https://apps.apple.com/app/id6817125699?pt=129123876&ct=hla-repo-games&mt=8)** — Bounce shots to make number bonds and clear puzzles.
+- **[Fluxo: Gravity Runner](https://apps.apple.com/app/id6787641780?pt=129123876&ct=hla-repo-games&mt=8)** — Flip gravity with one tap to dodge obstacles as the rules change.
+- **[RushOrb: Storm Atlas](https://apps.apple.com/app/id6819697945?pt=129123876&ct=hla-repo-games&mt=8)** — Call in weather abilities to change how an arcade run plays out.
+- **[Cash Empire Clicker](https://apps.apple.com/app/id6787609925?pt=129123876&ct=hla-repo-games&mt=8)** — Build businesses and reinvest what you earn in an idle tycoon game.
+- **[PastRush: History Detective](https://apps.apple.com/app/id6818795908?pt=129123876&ct=hla-repo-games&mt=8)** — Follow clues across maps and historical settings to solve cases.
+- **[Puffgrove: Grove Creatures](https://apps.apple.com/app/id6823566932?pt=129123876&ct=hla-repo-games&mt=8)** — Grow a home for creatures as you keep up small habits.
+
+## Work & money
+
+- **[EarnCheck: Shift & Pay Tracker](https://apps.apple.com/app/id6798048163?pt=129123876&ct=hla-repo-work&mt=8)** — Record shifts and compare your hours and pay with your stub.
+- **[MoneyShield: Sub Tracker](https://apps.apple.com/app/id6787559121?pt=129123876&ct=hla-repo-work&mt=8)** — List subscriptions, review renewals and find recurring bills to check.
+- **[ScopeBid: Estimate & Invoice](https://apps.apple.com/app/id6796729890?pt=129123876&ct=hla-repo-work&mt=8)** — Build a job estimate and turn it into an invoice.
+- **[BookingSolved: Client Booking](https://apps.apple.com/app/id6800187784?pt=129123876&ct=hla-repo-work&mt=8)** — Turn appointment details into calendar bookings.
+
+## Family & home
+
+- **[Family Ready: Emergency Plan](https://apps.apple.com/app/id6792019825?pt=129123876&ct=hla-repo-family&mt=8)** — Keep household contacts, meeting places and emergency plans together.
+- **[RoomMend: Safer Home Plans](https://apps.apple.com/app/id6820106548?pt=129123876&ct=hla-repo-family&mt=8)** — Walk through the house room by room and log what needs attention.
+- **[Brainy Bucks: Math & Reading](https://apps.apple.com/app/id6788619891?pt=129123876&ct=hla-repo-family&mt=8)** — Give children short maths and reading practice with progress rewards.
+
+## Relationships & writing
+
+- **[UnFight: Couples & Marriage](https://apps.apple.com/app/id6794421070?pt=129123876&ct=hla-repo-relationships&mt=8)** — Find a starting point for a conversation after a disagreement.
+- **[SecondYes: Second Date Planner](https://apps.apple.com/app/id6806461390?pt=129123876&ct=hla-repo-relationships&mt=8)** — Plan a second date around the time and setting you have in mind.
+- **[Dear You: Daily Letters](https://apps.apple.com/app/id6792827344?pt=129123876&ct=hla-repo-relationships&mt=8)** — Start a private note or letter with a daily writing prompt.
+
+## Sunset & outdoors
+
+- **[Asterfold: Sunset Planner](https://apps.apple.com/app/id6806044403?pt=129123876&ct=hla-repo-outdoors&mt=8)** — Plan a sunset photo around golden-hour timing and the path of the sun.
