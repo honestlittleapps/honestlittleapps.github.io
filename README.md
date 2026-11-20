@@ -1,5 +1,7 @@
 # Honest Little Apps
 
+[Check which apps fit your iPhone](https://headless-sweachsbuvh-simpletonfacts-140e.wix-site-host.com/iphone-compatibility-check.html?utm_source=github&utm_medium=readme)
+
 Browse 37 independent iPhone apps by what you want to do. Each link opens the official App Store listing, where you can check device compatibility, local availability and optional purchases.
 
 [Free calendars](https://honestlittleapps.github.io/calendars/) · [Quick guides](https://honestlittleapps.github.io/stories/) · [Press and partner kits](https://honestlittleapps.github.io/partners/)
