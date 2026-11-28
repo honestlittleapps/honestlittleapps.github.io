@@ -1,5 +1,7 @@
 # Honest Little Apps
 
+[Explore the free Play & Practice browser tools](https://hla-play-and-practice.simpletonfacts.workers.dev/)
+
 [Find the wrong note in a music box melody](https://honestlittleappsarcade.blogspot.com/2026/11/music-box-ear-training-game-find-wrong.html) · [Trace Ruth’s family line to David](https://smallgroupbiblestudyguides.blogspot.com/2026/11/ruth-to-david-family-tree-who-was.html)
 
 [Check which apps fit your iPhone](https://headless-sweachsbuvh-simpletonfacts-140e.wix-site-host.com/iphone-compatibility-check.html?utm_source=github&utm_medium=readme)
