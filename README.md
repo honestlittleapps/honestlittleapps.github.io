@@ -6,11 +6,11 @@
 
 [Check which apps fit your iPhone](https://headless-sweachsbuvh-simpletonfacts-140e.wix-site-host.com/iphone-compatibility-check.html?utm_source=github&utm_medium=readme)
 
-Browse 47 independent iPhone apps by what you want to do. Each link opens the official App Store listing, where you can check device compatibility, local availability and optional purchases.
+Browse 49 independent iPhone apps by what you want to do. Each link opens the official App Store listing, where you can check device compatibility, local availability and optional purchases.
 
 Play six short rounds on SlowDen. [Arrange a garden of chords](https://slowden.com/games/the-briar-chord-9d108/) or [guide Pip across a firefly lagoon](https://slowden.com/games/pip-s-last-raft-54oyt/). Both games also run in the [studio arcade](https://honestlittleappsarcade.blogspot.com/).
 
-[Browse all 47 apps by task](https://honestlittleappsarcade.blogspot.com/p/find-iphone-app-by-task-us-and-canadian.html) · [Subscribe to app releases](https://honest-little-apps.simpletonfacts.workers.dev/app-releases.atom)
+[Explore the task directory](https://honestlittleappsarcade.blogspot.com/p/find-iphone-app-by-task-us-and-canadian.html) · [Subscribe to app releases](https://honest-little-apps.simpletonfacts.workers.dev/app-releases.atom)
 
 [Free calendars](https://honestlittleapps.github.io/calendars/) · [Quick guides](https://honestlittleapps.github.io/stories/) · [Press and partner kits](https://honestlittleapps.github.io/partners/)
 
@@ -21,6 +21,9 @@ Play six short rounds on SlowDen. [Arrange a garden of chords](https://slowden.c
 [GrimeBloom or Moteparade? Compare the music puzzles and try both exercises.](https://honest-little-apps.simpletonfacts.workers.dev/music-puzzle-games-for-iphone.html)
 
 ## November releases
+
+- **[AheadSignal: Parking Timer](https://apps.apple.com/app/id6830919010?pt=129123876&ct=repo-aheadsignal-launch&mt=8)** — Save a parking spot and get a move-by time from the limits you enter. [Calculate when to walk back](https://hla-play-and-practice.simpletonfacts.workers.dev/parking-meter-return-time-calculator.html) or [make a garage spot note](https://hla-play-and-practice.simpletonfacts.workers.dev/parking-spot-note-builder.html).
+- **[Blip: Family Time Zone Clock](https://apps.apple.com/app/id6830901901?pt=129123876&ct=repo-blip-launch&mt=8)** — Find when you and someone far away are both free. [Try the family call planner](https://hla-play-and-practice.simpletonfacts.workers.dev/best-time-to-call-across-time-zones.html) or [make a travel check-in text](https://familyemergencyplanchecklist.blogspot.com/2026/11/family-travel-check-in-text-template.html).
 
 - **[GrimeBloom: Island Songs](https://apps.apple.com/app/id6832183767?pt=129123876&ct=hla-readme-latest&mt=8)** — Place a stone on each beat. Its chord must reach the flowers and leave the briars untouched. [Play the piano inversion trainer](https://honest-little-apps.simpletonfacts.workers.dev/piano-chord-inversion-trainer.html).
 - **[Gecko Gulp: Eat & Grow](https://apps.apple.com/app/id6825758988?pt=129123876&ct=hla-readme-latest&mt=8)** — Guide a hungry gecko and use its shed skin to reshape the board. [Try the gecko puzzle](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/try-it/gecko-shed-puzzle.html).
