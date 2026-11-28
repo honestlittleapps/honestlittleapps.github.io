@@ -8,6 +8,8 @@ Browse 47 independent iPhone apps by what you want to do. Each link opens the of
 
 [US and Canadian store links for every app](https://honest-little-apps.simpletonfacts.workers.dev/app-store-links-us-canada.html)
 
+[Work backwards from dinner time](https://honest-little-apps.simpletonfacts.workers.dev/what-time-should-i-start-cooking.html) · [Play the Bible cities quiz](https://honest-little-apps.simpletonfacts.workers.dev/bible-cities-quiz.html)
+
 [GrimeBloom or Moteparade? Compare the music puzzles and try both exercises.](https://honest-little-apps.simpletonfacts.workers.dev/music-puzzle-games-for-iphone.html)
 
 ## November releases
