@@ -6,6 +6,10 @@
 
 Browse 47 independent iPhone apps by what you want to do. Each link opens the official App Store listing, where you can check device compatibility, local availability and optional purchases.
 
+Play six short rounds on SlowDen. [Arrange a garden of chords](https://slowden.com/games/the-briar-chord-9d108/) or [guide Pip across a firefly lagoon](https://slowden.com/games/pip-s-last-raft-54oyt/). Both games also run in the [studio arcade](https://honestlittleappsarcade.blogspot.com/).
+
+[Browse all 47 apps by task](https://honestlittleappsarcade.blogspot.com/p/find-iphone-app-by-task-us-and-canadian.html) · [Subscribe to app releases](https://honest-little-apps.simpletonfacts.workers.dev/app-releases.atom)
+
 [Free calendars](https://honestlittleapps.github.io/calendars/) · [Quick guides](https://honestlittleapps.github.io/stories/) · [Press and partner kits](https://honestlittleapps.github.io/partners/)
 
 [US and Canadian store links for every app](https://honest-little-apps.simpletonfacts.workers.dev/app-store-links-us-canada.html)
