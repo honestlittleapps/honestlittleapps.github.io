@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>15-note music box transposer and range checker | Honest Little Apps</title><meta name="description" content="Check which melody notes fit a 15-note C music box. Find the closest transposition, hear missing notes as rests, and view the paper strip before punching it."><link rel="canonical" href="https://honestlittleapps.github.io/15-note-music-box-transposer.html"><meta property="og:title" content="15-note music box transposer and range checker"><meta property="og:description" content="Check which melody notes fit a 15-note C music box. Find the closest transposition, hear missing notes as rests, and view the paper strip before punching it."><meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/39/84/153984ff-f1ff-0ada-c85d-c0b736fff7e2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg"><meta property="og:image:alt" content="Moteparade app icon"><meta property="og:type" content="website"><meta property="og:url" content="https://honestlittleapps.github.io/15-note-music-box-transposer.html"><link rel="icon" href="/favicon.png"><meta name="apple-itunes-app" content="app-id=6826991814, affiliate-data=pt=129123876&amp;ct=gh-boxrange-banner&amp;mt=8"><meta name="theme-color" content="#102629"><style>*{box-sizing:border-box}html{color-scheme:dark}body{--bg:#0c2022;--panel:#153337;--ink:#f9f3dc;--text:#c6d9d5;--pop:#ffce73;--edge:#416168;--shadow:#082125;background:var(--bg);color:var(--ink);margin:0;font:17px/1.55 "Segoe UI",system-ui,sans-serif}body.brass{--bg:#231c24;--panel:#362831;--text:#e3d7d8;--pop:#ffc881;--edge:#705957;--shadow:#201419}body.catalog{--bg:#101c20;--panel:#1a2b32;--pop:#b4edc8}header,main,footer{width:min(100% - 36px,880px);margin:auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--edge);padding:19px 0;gap:12px}header a,footer a{font-weight:650}a{color:var(--pop);text-underline-offset:.18em}header a:first-child{color:var(--ink);text-decoration:none}h1,h2,.display{font-family:Georgia,"Times New Roman",serif;line-height:1.04;font-weight:500;letter-spacing:-.035em}h1{font-size:clamp(41px,7.6vw,80px);max-width:16ch;margin:14px 0 15px;text-wrap:balance}h2{font-size:clamp(27px,4.6vw,44px);margin:.5em 0}.intro{max-width:65ch;color:var(--text);font-size:clamp(17px,2vw,21px);margin:0}.mast{margin:clamp(32px,5vw,65px) 0 25px}.board{padding:clamp(16px,4vw,34px);background:var(--panel);border:1px solid var(--edge);border-radius:14px;box-shadow:0 8px 0 var(--shadow)}.bar,.row,.answers{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bar{justify-content:space-between}.readout,.small{color:var(--text);font-size:.9rem}.instrument{position:relative;margin:20px 0;border-radius:8px;overflow:hidden;background:var(--bg)}button,select,textarea,input{font:inherit}button,.button,select{padding:10px 16px;min-height:44px;border-radius:7px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:620}.button{display:inline-block;text-decoration:none}button.primary,.button.primary{background:var(--pop);color:#1a2220;border-color:transparent}button:disabled{opacity:.53;cursor:default}button:enabled:hover,.button:hover{filter:brightness(1.12)}:focus-visible{outline:3px solid #f6b1f5;outline-offset:3px}button:active:enabled{transform:translateY(1px)}.feedback{min-height:3em;margin:11px 0;color:var(--ink)}.cta{border-left:3px solid var(--pop);padding:3px 0 3px 18px;margin:40px 0}.cta p{margin:7px 0 14px;max-width:60ch;color:var(--text)}.article{max-width:68ch;margin:38px 0}.article p,footer{color:var(--text)}footer{padding:20px 0 32px;border-top:1px solid var(--edge);margin-top:34px}.keys{display:flex;height:128px;padding:8px 5px 4px;position:relative}.white{flex:1;background:linear-gradient(#c6cebd,#fff8de);border:1px solid #263a36;border-radius:2px 2px 5px 5px;color:#293b37;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;font-size:.74rem}.white.lit{background:#ffce73}.black{position:absolute;top:8px;height:65%;width:3.3%;background:linear-gradient(#182e31,#09191a);border:1px solid #486064;border-radius:0 0 4px 4px;transform:translateX(-50%);pointer-events:none}.black.lit{background:#e5ab51}.choice[aria-pressed="true"]{border-color:var(--pop);box-shadow:inset 0 0 0 1px var(--pop)}.score{font:600 .88rem/1.5 ui-monospace,monospace;color:var(--pop)}.ticks{display:flex;gap:6px;margin:14px 0 5px}.ticks i{height:5px;background:var(--edge);width:24px;border-radius:3px}.ticks i.hit{background:var(--pop)}.ticks i.miss{background:#da8395}label{font-weight:700}textarea,input[type="search"]{width:100%;background:var(--bg);color:var(--ink);padding:10px 12px;border:1px solid var(--edge);border-radius:7px}textarea{margin:7px 0;font-family:ui-monospace,monospace;resize:vertical;min-height:70px}.stripwrap{overflow-x:auto;background:#f5e1b3;color:#3b2c22;margin:16px 0 10px;border-radius:6px}.strip{width:max-content;min-width:100%;padding:9px 12px;background:repeating-linear-gradient(0deg,transparent 0px,transparent 9px,#93794755 10px)}.striprow{height:10px;display:flex;align-items:center}.striprow span{width:18px;text-align:center;font:10px/10px monospace;flex:none}.striprow b{width:36px;font:10px/10px monospace}.striprow span.hole::before{content:"";display:inline-block;width:7px;height:7px;background:#473126;border-radius:50%}.striprow span.on{background:#d67b3980}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px;margin:14px 0 34px}.item{background:var(--panel);padding:17px;border:1px solid var(--edge);border-radius:8px}.item h3{font-size:1.05rem;line-height:1.34;margin:0 0 8px}.item a{display:inline-block;padding:5px 6px 5px 0;margin-right:8px}.item p{margin:5px 0;color:var(--text);font-size:.91rem}.item[hidden],section[hidden]{display:none}.article details summary{cursor:pointer;font-weight:650} @media(prefers-reduced-motion:no-preference){button,.button{transition:transform .1s,filter .15s}.lit{animation:settle .3s ease-out}@keyframes settle{from{filter:brightness(1.3)}to{filter:none}}}@media(max-width:550px){header{font-size:.9rem}.answers{display:grid;grid-template-columns:1fr}.answers button{text-align:left}.keys{height:103px}.white{font-size:.62rem}}</style></head>
+<body class="brass"><header><a href="/">Honest Little Apps</a><a href="/find-iphone-apps.html">Find an iPhone app</a></header><main><div class="mast"><h1>15-note music box transposer</h1><p class="intro">Before you punch the paper, check whether your melody fits. Enter the notes and find the smallest key change that keeps the tune intact.</p></div><section class="board" aria-label="Music box note checker"><div class="bar"><strong class="display" style="font-size:1.85rem" id="read">Check the strip</strong><span class="score" id="key"></span></div><div class="stripwrap" role="img" aria-label="Music box strip with a hole at each playable pitch"><div class="strip" id="strip"></div></div><label for="melody">Melody notes</label><textarea id="melody" spellcheck="false" maxlength="480">D4 F#4 A4 B4 A4 F#4 E4 D4</textarea><p class="small">Separate notes with spaces. Use an octave number with each note, up to 48 notes.</p><p id="status" role="status"></p><div class="row"><button class="primary" id="apply">Apply best shift</button><button id="orig">Original key</button><button id="example">Load example</button></div><p id="suggest" class="small"></p><p id="notesOut" class="score" aria-label="Transposed notes" style="overflow-wrap:anywhere"></p><div class="row"><button id="listen">Hear the strip</button><button id="stop" disabled>Stop</button></div><noscript>For the example above, move the melody two semitones down. D, F sharp and A become C, E and G.</noscript></section>
+<section class="article"><h2>Why does one note disappear?</h2><p>A 15-note C-major comb has the white notes from C up two octaves. This checker labels the lowest C as C4 and the highest as C6. A sharp or flat may fall between tines. A note can also fall outside the comb at either end.</p><p>Shifting every note by the same number of semitones preserves the intervals. Try the D-major example. Two F sharps have no tines. Shift it down two semitones and all eight notes fit. If a full fit is impossible, the tool shows which beats would be silent.</p><p>The preview gives each note one beat. It checks pitch range. Physical strips also need enough space between repeated punches for the mechanism to reset.</p><a href="https://www.mmdigest.com/archives/Digests/200211/2002.11.25.01.html">See the 15-note C comb layout</a></section><section class="cta"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/39/84/153984ff-f1ff-0ada-c85d-c0b736fff7e2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg" alt="Moteparade app icon" width="66" height="66" loading="lazy" style="border-radius:15px"><h2>Can you put the song in order?</h2><p>In Moteparade, a wind-up traveller turns the bridges behind it. The order you release the travellers decides whether the paper strip rings true. The first Songbook volume is free.</p><a class="button primary" href="https://apps.apple.com/us/app/moteparade/id6826991814?pt=129123876&amp;ct=gh-boxrange&amp;mt=8">Play Moteparade on the App Store</a></section><script>let soundContext;
+  async function readyAudio() {
+    const Audio = window.AudioContext || window.webkitAudioContext;
+    if (!Audio) throw Error('Audio is unavailable in this browser.');
+    if (!soundContext) soundContext = new Audio();
+    if (soundContext.state !== 'running') await soundContext.resume();
+    return soundContext;
+  }
+  function sound(midi, when, duration = .78, volume = .1) {
+    const osc = soundContext.createOscillator(), gain = soundContext.createGain();
+    osc.type = 'triangle';
+    osc.frequency.value = 440 * Math.pow(2, (midi - 69) / 12);
+    gain.gain.setValueAtTime(.0001, when);
+    gain.gain.exponentialRampToValueAtTime(volume, when + .015);
+    gain.gain.exponentialRampToValueAtTime(.0001, when + duration);
+    osc.connect(gain); gain.connect(soundContext.destination);
+    osc.start(when); osc.stop(when + duration + .02);
+    osc.onended = () => {osc.disconnect(); gain.disconnect()}; return osc;
+  }
+const boxModel=function(){
+  const natural=[0,2,4,5,7,9,11];
+  const noteNames=['C','C#','D','Eb','E','F','F#','G','Ab','A','Bb','B'];
+  const pitchName=n=>noteNames[(n%12+12)%12]+(Math.floor(n/12)-1);
+  const allowed=n=>n>=60&&n<=84&&natural.includes(n%12);
+  function parseNotes(raw){
+    let items=raw.trim().split(/[\s,|]+/).filter(Boolean);
+    if(!items.length)throw Error('Enter at least one note, for example D4 F#4 A4.');
+    if(items.length>48)throw Error('Use up to 48 notes at a time.');
+    return items.map((v,i)=>{
+      const m=/^([a-g])([#b♯♭]?)([0-8])$/i.exec(v);
+      if(!m)throw Error('Note '+(i+1)+' needs a letter and octave, for example F#4 or Bb4.');
+      const semitone=({C:0,D:2,E:4,F:5,G:7,A:9,B:11})[m[1].toUpperCase()]+(['#','♯'].includes(m[2])?1:['b','♭'].includes(m[2].toLowerCase())?-1:0);
+      return (Number(m[3])+1)*12+semitone
+    })
+  }
+  function bestShift(notes){
+    const lo=60-Math.max(...notes),hi=84-Math.min(...notes);let best={n:0,score:notes.filter(allowed).length};
+    for(let n=lo;n<=hi;n++){let score=notes.filter(p=>allowed(p+n)).length;
+      if(score>best.score||(score===best.score&&(Math.abs(n)<Math.abs(best.n)||(Math.abs(n)===Math.abs(best.n)&&n<best.n))))best={n,score};
+    }return best
+  }
+  return {natural,noteNames,pitchName,allowed,parseNotes,bestShift}
+};
+(function(){
+ const get=id=>document.getElementById(id), model=boxModel(), rows=Array.from({length:25},(_,i)=>84-i).filter(model.allowed);
+ let shifted=[],shift=0,voices=[],timers=[],run=0;
+ function stop(){run++;voices.forEach(v=>{try{v.stop()}catch{}});voices=[];timers.forEach(clearTimeout);timers=[];document.querySelectorAll('.strip .on').forEach(c=>c.classList.remove('on'));get('stop').disabled=true}
+ function draw(){
+   const strip=get('strip');strip.replaceChildren();rows.forEach(p=>{
+     const row=document.createElement('div');row.className='striprow';const label=document.createElement('b');label.textContent=model.pitchName(p);row.append(label);
+     shifted.forEach((n,i)=>{const cell=document.createElement('span');cell.dataset.col=i;if(n===p)cell.className='hole';row.append(cell)});strip.append(row)
+   })
+ }
+ const signed=n=>n===0?'0':n>0?'+'+n:String(n);
+ function check(auto=false){
+   stop();
+   try{
+     const notes=model.parseNotes(get('melody').value),best=model.bestShift(notes);if(auto)shift=best.n;
+     shifted=notes.map(n=>n+shift);let missing=shifted.map((p,i)=>model.allowed(p)?'':model.pitchName(p)+' at beat '+(i+1)).filter(Boolean);
+     get('read').textContent=(shifted.length-missing.length)+' of '+shifted.length+' pitches fit';
+     get('status').textContent=missing.length?'Missing on this strip: '+missing.join(', ')+'.':'Every pitch has a tine on this strip.';
+     get('key').textContent='Shift '+signed(shift)+' semitones';get('notesOut').textContent=shifted.map(model.pitchName).join(' ');
+     get('suggest').textContent=best.score===notes.length?'Closest full fit: '+signed(best.n)+' semitones.':'Best available shift: '+signed(best.n)+' semitones, covering '+best.score+' of '+notes.length+' beats.';
+     get('apply').disabled=shift===best.n;get('orig').disabled=shift===0;get('listen').disabled=false;
+   }catch(e){shifted=[];get('read').textContent='Check your notes';get('status').textContent=e.message;get('notesOut').textContent='';get('suggest').textContent='';get('key').textContent='';['apply','orig','listen'].forEach(id=>get(id).disabled=true)}
+   draw()
+ }
+ get('melody').oninput=()=>{shift=0;check()};get('apply').onclick=()=>check(true);get('orig').onclick=()=>{shift=0;check()};get('stop').onclick=stop;
+ get('example').onclick=()=>{get('melody').value='D4 F#4 A4 B4 A4 F#4 E4 D4';shift=0;check()};
+ get('listen').onclick=async()=>{
+   stop();const current=run;
+   try{const ctx=await readyAudio();if(current!==run)return;const start=ctx.currentTime+.04;get('stop').disabled=false;
+     shifted.forEach((n,i)=>{if(model.allowed(n))voices.push(sound(n,start+i*.3,.55,.12));timers.push(setTimeout(()=>{document.querySelectorAll('.strip .on').forEach(c=>c.classList.remove('on'));document.querySelectorAll('[data-col="'+i+'"]').forEach(c=>c.classList.add('on'))},i*300+40))});
+     timers.push(setTimeout(stop,shifted.length*300+340))
+   }catch{get('status').textContent='Audio is unavailable. The pitch check and transposed notes are shown here.'}
+ };
+ check()
+})();</script></main><footer>Made by Honest Little Apps · <a href="/app-store-links-us-canada.html">US and Canadian App Store links</a></footer></body></html>
