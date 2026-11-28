@@ -2,9 +2,24 @@
 
 [Check which apps fit your iPhone](https://headless-sweachsbuvh-simpletonfacts-140e.wix-site-host.com/iphone-compatibility-check.html?utm_source=github&utm_medium=readme)
 
-Browse 37 independent iPhone apps by what you want to do. Each link opens the official App Store listing, where you can check device compatibility, local availability and optional purchases.
+Browse 47 independent iPhone apps by what you want to do. Each link opens the official App Store listing, where you can check device compatibility, local availability and optional purchases.
 
 [Free calendars](https://honestlittleapps.github.io/calendars/) · [Quick guides](https://honestlittleapps.github.io/stories/) · [Press and partner kits](https://honestlittleapps.github.io/partners/)
+
+[US and Canadian store links for every app](https://honestlittleapps.github.io/app-store-links-us-canada.html)
+
+## November releases
+
+- **[GrimeBloom: Island Songs](https://apps.apple.com/app/id6832183767?pt=129123876&ct=hla-readme-latest&mt=8)** — Place a stone on each beat. Its chord must reach the flowers and leave the briars untouched. [Play the piano inversion trainer](https://honestlittleapps.github.io/piano-chord-inversion-trainer.html).
+- **[Gecko Gulp: Eat & Grow](https://apps.apple.com/app/id6825758988?pt=129123876&ct=hla-readme-latest&mt=8)** — Guide a hungry gecko and use its shed skin to reshape the board. [Try the gecko puzzle](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/try-it/gecko-shed-puzzle.html).
+- **[VerseInView: Bible Atlas](https://apps.apple.com/app/id6826941663?pt=129123876&ct=hla-readme-latest&mt=8)** — Follow a Bible journey on a map and see where each stop fits in the story. [Explore Paul’s route](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/atlas/pauls-first-missionary-journey-map.html).
+- **[Leaveword: Hiking Trip Planner](https://apps.apple.com/app/id6819138224?pt=129123876&ct=hla-readme-latest&mt=8)** — Write a hiking trip plan with your route, turnaround and check-in details. [Build a trip message](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/try-it/hiking-trip-plan-message.html).
+- **[MazeFang: Gate Logic Puzzle](https://apps.apple.com/app/id6819705249?pt=129123876&ct=hla-readme-latest&mt=8)** — Swing an iron gate, tuck a sleeping Fang into its pen, then get the keeper out. [Try a swing gate](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/try-it/swing-gate-logic-puzzle.html).
+- **[DozeFold: Fall Back Asleep](https://apps.apple.com/app/id6830896466?pt=129123876&ct=hla-readme-latest&mt=8)** — Give a racing mind something quiet to settle on when you wake in the night. [Try the quiet picture shuffle](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/try-it/quiet-picture-shuffle.html).
+- **[DinnerHandy: Easy Dinner Ideas](https://apps.apple.com/app/id6826415429?pt=129123876&ct=hla-readme-latest&mt=8)** — Pick a low-effort dinner when deciding what to cook is the hard part. [Scale a recipe](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/kitchen/half-recipe-calculator.html).
+- **[Moteparade](https://apps.apple.com/app/id6826991814?pt=129123876&ct=hla-readme-latest&mt=8)** — Send the wind-up travellers across the bridges in the order that plays the strip true. [Transpose a music-box melody](https://honestlittleapps.github.io/15-note-music-box-transposer.html).
+- **[EchoMallow: English Listening](https://apps.apple.com/app/id6824098747?pt=129123876&ct=hla-readme-latest&mt=8)** — Replay a spoken clue, catch the decisive phrase and solve a listening case. [Listen and spell six names](https://honestlittleapps.github.io/english-listening-spelling-names.html).
+- **[Oopsville: Big Consequences](https://apps.apple.com/app/id6823844166?pt=129123876&ct=hla-readme-latest&mt=8)** — Make a decision in a tiny town and follow the consequences through its story. [Build a story chain](https://headless-ncnmefnfhno-simpletonfacts-140e.wix-site-host.com/try-it/cause-and-effect-chain-maker.html).
 
 ## Bible study & prayer
 
