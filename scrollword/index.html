@@ -91,3 +91,19 @@ paint();if(over)finish(guesses[guesses.length-1]===W);
 <p><code>&lt;iframe src="https://honestlittleapps.github.io/scrollword/embed.html" title="Scrollword daily Bible word game" width="100%" height="720" style="max-width:440px;border:0" loading="lazy"&gt;&lt;/iframe&gt;</code></p>
 <h2>Love word games about the Bible?</h2><a class="spot" href="https://apps.apple.com/us/app/scrollway-bible-study-game/id6821770165?pt=129123876&ct=scrollword-web&mt=8"><img src="https://honestlittleapps.github.io/promo/6821770165-strip.jpg" alt="Scrollway: Bible Study Game app screenshots" width="960" height="600" loading="lazy"><div class="sb"><img src="https://honestlittleapps.github.io/icons/6821770165.jpg" alt="" width="52" height="52"><div><b>Scrollway: Bible Study Game</b><span>Free on the App Store for iPhone</span></div><i>Get</i></div></a><a class="inl" href="https://honestlittleapps.github.io/inside/scrollway/">See inside Scrollway: screenshots and a 10-second preview ›</a>
 <footer><a href="https://honestlittleapps.github.io/wallpapers/">Wallpapers</a> · <a href="https://honestlittleapps.github.io/books/">Free eBooks</a> · <a href="https://honestlittleapps.github.io/sounds/">Sounds</a> · <a href="https://honestlittleapps.github.io/cards/">E-cards</a> · <a href="https://honestlittleapps.github.io/calendars/">Calendars</a> · <a href="https://honestlittleapps.github.io/">Honest Little Apps</a></footer></div></body></html>
+<script>
+(() => {
+  const source = new URLSearchParams(location.search).get('utm_source');
+  for (const card of document.querySelectorAll('a.appcard[href*="id6821770165"]')) {
+    const url = new URL(card.href);
+    const campaign = url.searchParams.get('ct');
+    if (campaign !== 'scrollword-web' && campaign !== 'scrollword-done') continue;
+    const label = card.querySelector('span');
+    if (campaign === 'scrollword-done' && label) label.textContent = 'Keep playing with Bible trivia and timeline puzzles';
+    if (source === 'wordleverse.net') {
+      url.searchParams.set('ct', campaign === 'scrollword-done' ? 'scrollword-wordleverse-done' : 'scrollword-wordleverse-start');
+      card.href = url.href;
+    }
+  }
+})();
+</script>
