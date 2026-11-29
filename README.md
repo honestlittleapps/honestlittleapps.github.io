@@ -1,5 +1,7 @@
 # Honest Little Apps
 
+[Find an app in the 49-app directory](https://youneedthisapp.github.io/) · [Play The Chain Lock on SlowDen](https://slowden.com/games/the-chain-lock/)
+
 [Explore the free Play & Practice browser tools](https://hla-play-and-practice.simpletonfacts.workers.dev/)
 
 [Find the wrong note in a music box melody](https://honestlittleappsarcade.blogspot.com/2026/11/music-box-ear-training-game-find-wrong.html) · [Trace Ruth’s family line to David](https://smallgroupbiblestudyguides.blogspot.com/2026/11/ruth-to-david-family-tree-who-was.html)
@@ -14,7 +16,7 @@ Play six short rounds on SlowDen. [Arrange a garden of chords](https://slowden.c
 
 [Free calendars](https://honestlittleapps.github.io/calendars/) · [Quick guides](https://honestlittleapps.github.io/stories/) · [Press and partner kits](https://honestlittleapps.github.io/partners/)
 
-[US and Canadian store links for every app](https://honest-little-apps.simpletonfacts.workers.dev/app-store-links-us-canada.html)
+[US, Canadian, Mexican and Spanish App Store links for every app](https://headless-qpabxsynkhp-simpletonfacts-140e.wix-site-host.com/find-an-iphone-app.html)
 
 [Work backwards from dinner time](https://honest-little-apps.simpletonfacts.workers.dev/what-time-should-i-start-cooking.html) · [Play the Bible cities quiz](https://honest-little-apps.simpletonfacts.workers.dev/bible-cities-quiz.html)
 
